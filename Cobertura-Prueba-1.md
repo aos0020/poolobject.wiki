@@ -1,6 +1,7 @@
 # testAcquireReusable()
 Primer Test Creado.
 
+Información Extraida de Jacoco
 
 ![image](https://github.com/user-attachments/assets/9d144f0f-a095-49d5-b95b-62319beea6cc)
 
