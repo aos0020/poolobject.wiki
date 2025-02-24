@@ -1,1 +1,12 @@
 # testAcquireReusable()
+Primer Test Creado.
+
+
+![image](https://github.com/user-attachments/assets/9d144f0f-a095-49d5-b95b-62319beea6cc)
+
+
+
+![image](https://github.com/user-attachments/assets/1283853f-da74-4d21-ae0f-db611a82540c)
+
+
+![image](https://github.com/user-attachments/assets/d298ef80-f4d7-49a5-b4ea-cfe421d34381)
