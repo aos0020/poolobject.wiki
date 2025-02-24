@@ -19,3 +19,6 @@ Información Extraida de Jacoco
 
 
 ![image](https://github.com/user-attachments/assets/e44b0dba-e6d2-4b90-81b9-d56fa9ce9734)
+
+
+![image](https://github.com/user-attachments/assets/49229926-f4a5-4c32-bd2b-f2b7ef7535c4)
