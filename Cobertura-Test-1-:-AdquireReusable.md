@@ -23,6 +23,8 @@ Información Extraida de Jacoco
 
 ![image](https://github.com/user-attachments/assets/49229926-f4a5-4c32-bd2b-f2b7ef7535c4)
 
+![image](https://github.com/user-attachments/assets/2dafa924-e97f-4a0e-888f-47192163abee)
+
 
 # Codecov
 Al añadir el primer test, +25.72% de cambios.
