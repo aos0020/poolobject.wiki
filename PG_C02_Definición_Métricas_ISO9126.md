@@ -1,13 +1,13 @@
 
-| Nombre medida 1      | 						  |
+| Nombre medida 1      | Lenguajes de Programación que Admiten	  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | ¿Número de lenguajes soportados por la herramienta?   |
+| Método de aplicación | Conocer el número de lenguajes soportados por la herramienta                         |
+| Medición fórmula     | NumLen = Numero de Lenguajes Len = Lenguaje                     |
+| Interpretación       | 0 <= NL (Cuanto más alto NL mejor)                         |
+| Tipo escala          | Absoluta                         |
+| Tipo medida          | NL = Count Len                         |
+| Fuente de medición   | Revisión Documentación Herramienta                         |
 
 
 
