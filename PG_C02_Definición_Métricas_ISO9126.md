@@ -18,7 +18,7 @@
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo medida          |   Count                       |
 | Fuente de medición   |                          |
 
 
@@ -28,8 +28,8 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo escala          |    Nominal                      |
+| Tipo medida          |    Desktop, Cloud, ambas                     |
 | Fuente de medición   |                          |
 
 
@@ -72,7 +72,7 @@
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo medida          |   Count                       |
 | Fuente de medición   |                          |
 
 | Nombre medida 8     | Número de indicadores gráficos con los que trabaja|
@@ -92,7 +92,7 @@
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo medida          |  Verdadero /Falso                         |
 | Fuente de medición   |                          |
 
 | Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
@@ -102,7 +102,7 @@
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo medida          |  Verdadero /Falso                        |
 | Fuente de medición   |                          |
 
 | Nombre medida 11     | ¿Qué tipo de licencia tiene la aplicación?|
