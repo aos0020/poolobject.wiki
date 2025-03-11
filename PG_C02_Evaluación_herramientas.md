@@ -1,8 +1,8 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Nombre medida1	         |        | 	     |		        |	        | 
-| Nombre medida2	         |        | 	     |		        |	        | 
-| Nombre medida3	         |        | 	     |		        |	        | 
+| Lenguajes Programación Soportados	         |        | 	     |		        |	        | 
+| Integración	         |        | 	     |		        |	        | 
+| Herramienta on Cloud	         |        | 	     |		        |	        | 
 | Nombre medida4	         |        | 	     |		        |	        | 
 | Nombre medida5	         |        | 	     |		        |	        | 
 | Nombre medida6	         |        | 	     |		        |	        | 
