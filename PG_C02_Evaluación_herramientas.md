@@ -8,7 +8,7 @@
 | Configuración de reglas/issue/heurísticas de calidad	         |        | 	     |		        |	        | 
 | Exportación de resultados (cvs/html/xml)	         |   0     | 	 0    |		0        |	 [2](https://community.sonarsource.com/t/how-to-export-the-sonarqube-analysis-report-to-pdf-or-excel-file/12894)       | 
 | Número de indicadores gráficos con los que trabaja	         |        | 	     |		        |	        | 
-| ¿Análiza la deuda técnica?	         |        | 	     |		        |	        | 
+| ¿Análiza la deuda técnica?	         |        | 	     |		        | [SI](https://www.bitegarden.com/como-evaluar-deuda-tecnica-sonarqube)	        | 
 | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?	         |        | 	     |		        |	        | 
 | ¿Qué tipo de licencia tiene la aplicación?	         |        | 	     |		        |	        | 
 
