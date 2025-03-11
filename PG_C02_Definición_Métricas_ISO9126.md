@@ -13,13 +13,13 @@
 
 | Nombre medida 2      | Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab)|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
+| Propósito            |   Cuál es el número de repositorios de gestión soportados por la herramienta                       |
+| Método de aplicación |   Conocer el número de repositorios de gestión soportados por la herramienta                       |
+| Medición fórmula     |   NumRep    = Número de Repositorios Rep = Repositorios                    |
+| Interpretación       |   0 <= NumRep ( Cuanto más alto NumRep mejor)                       |
 | Tipo escala          |   Absoluta                       |
-| Tipo medida          |   Count                       |
-| Fuente de medición   |                          |
+| Tipo medida          |   NumRep = Count  Rep                     |
+| Fuente de medición   |   Revisión Documentación Herramienta                         |
 
 
 | Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud|
