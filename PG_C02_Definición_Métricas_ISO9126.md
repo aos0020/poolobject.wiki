@@ -107,10 +107,10 @@
 
 | Nombre medida 11     | ¿Qué tipo de licencia tiene la aplicación?|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |    Nominal                      |
-| Tipo medida          |    Gratis / Limitada / de PAGO                      |
-| Fuente de medición   |                          |
+| Propósito            |  Identificar de que tipo de licencia es la aplicación                        |
+| Método de aplicación |  Verificar si la licencia es de tipo gratuita, limitada o de pago                        |
+| Medición fórmula     |  Gratuita, Limita, Pago                        |
+| Interpretación       |  Es favorable si la licencia es de pago, tiene más herramientas                        |
+| Tipo escala          |  Nominal                      |
+| Tipo medida          |  Gratis / Limitada / de PAGO                      |
+| Fuente de medición   |  Documentación de la Herramienta                            |
