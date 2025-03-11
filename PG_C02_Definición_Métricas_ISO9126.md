@@ -91,19 +91,19 @@
 | Método de aplicación | Uso de métricas específicas como complejidad ciclomática, duplicación de código, o análisis estructural mediante herramientas automatizadas.                         |
 | Medición fórmula     | Depende del enfoque: puede ser el cálculo del costo de reparación (e.g., puntos de función COSMIC, SQALE Model) o clasificación por severidad de problemas estructurales.                         |
 | Interpretación       | Valores altos indican mayor deuda técnica, lo que implica mayor esfuerzo y costo para su resolución.                         |
-| Tipo escala          | Nominal u ordinal, dependiendo de si se clasifica (e.g., "baja", "media", "alta") o se mide en términos absolutos (e.g., horas o costo).                      |
-| Tipo medida          | Cuantitativa (e.g., costo en dólares, puntos COSMIC o SQALE)                          |
+| Tipo escala          | Nominal                     |
+| Tipo medida          | Verdadero /Falso                        |
 | Fuente de medición   | Herramientas de análisis estático del código, revisiones manuales o métricas estándares como puntos de función COSMIC,SQALE Model.                         |
 
 | Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
+| Propósito            |  Evaluar la capacidad del software para gestionar revisiones manuales y minimizar los falsos positivos, asegurando la precisión y eficiencia en los procesos de revisión.                        |
+| Método de aplicación |  Uso de herramientas automatizadas para identificar falsos positivos y realizar un seguimiento de las revisiones manuales, complementado con auditorías y pruebas para verificar su efectividad.                        |
+| Medición fórmula     |  Número de falsos positivos detectados / Total de alertas generadas. Adicionalmente, porcentaje de revisiones manuales gestionadas correctamente.                        |
+| Interpretación       |  Un menor porcentaje de falsos positivos indica mayor precisión del sistema. Una alta proporción de revisiones manuales correctamente gestionadas refleja un control efectivo del proceso.                        |
 | Tipo escala          |  Nominal                        |
 | Tipo medida          |  Verdadero /Falso                        |
-| Fuente de medición   |                          |
+| Fuente de medición   |  Herramientas de análisis estático del código, sistemas de gestión de revisiones, y auditorías manuales.                        |
 
 | Nombre medida 11     | ¿Qué tipo de licencia tiene la aplicación?|
 |----------------------|--------------------------|
