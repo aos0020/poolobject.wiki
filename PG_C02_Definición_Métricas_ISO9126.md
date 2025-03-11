@@ -1,7 +1,7 @@
 
 | Nombre medida 1      | Lenguaje de programación sobre los que trabajan	  |
 |----------------------|--------------------------|
-| Propósito            | ¿Número de lenguajes soportados por la herramienta?   |
+| Propósito            | Cúal es el número de lenguajes soportados por la herramienta   |
 | Método de aplicación | Conocer el número de lenguajes soportados por la herramienta                         |
 | Medición fórmula     | NumLen = Numero de Lenguajes Len = Lenguaje                     |
 | Interpretación       | 0 <= NL (Cuanto más alto NL mejor)                         |
@@ -35,35 +35,35 @@
 
 | Nombre medida 4      | Número de métricas de código que calcula|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Medir cuantas métricas de calidad de código son evaluadas por la herramienta                       |
+| Método de aplicación | Contar el número de métricas evaluadas por la herramienta.                          |
+| Medición fórmula     | X = A , A = Número total de métricas de código evaluadas.                         |
+| Interpretación       | 0 <= X Cuanto mas grande mejor.                         |
+| Tipo escala          | Absoluta                         |
+| Tipo medida          | Count                         |
+| Fuente de medición   | Documentación de la Herramienta                         |
 
 
 | Nombre medida 5      |Número de características ISO/IEC 25000 						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            | Medir cuántas de las seis características de calidad definidas en la norma ISO/IEC 9126 están soportadas por la herramienta                         |
+| Método de aplicación | Identificar cuántas de las seis características de la ISO/IEC 9126 (Funcionalidad, Fiabilidad, Usabilidad, Eficiencia, Mantenibilidad y Portabilidad) son soportadas                         |
+| Medición fórmula     | X = A/6 , donde A es el número de características cubiertas, y 6 el total                         |
+| Interpretación       | X <= 1 , un valor mas cercano a 1 tendrá una cobertura mas completa                         |
+| Tipo escala          | Absoluta                         |
+| Tipo medida          | Tanto por ciento. (count/count)                         |
+| Fuente de medición   | Documentación                         |
 
 
 | Nombre medida 6      | Configuración de reglas/issue/heurísticas de calidad						  |
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
-| Fuente de medición   |                          |
+| Propósito            |Definir y aplicar reglas de análisis estático para identificar problemas de calidad en el código                          |
+| Método de aplicación | Configuración de un conjunto de reglas en herramientas de análisis de código                         |
+| Medición fórmula     | X = Verdadero o Falso                          |
+| Interpretación       | X = Verdadero, permite configurar, X=Falso, no permite configurar                         |
+| Tipo escala          | Verdadero o Falso                         |
+| Tipo medida          | Nominal                         |
+| Fuente de medición   | Documentación herramienta.                        |
 
 | Nombre medida 7     | Exportación de resultados (cvs/html/xml)|
 |----------------------|--------------------------|
