@@ -46,9 +46,9 @@
 
 | Nombre medida 5      |Número de características ISO/IEC 25000 						  |
 |----------------------|--------------------------|
-| Propósito            | Medir cuántas de las seis características de calidad definidas en la norma ISO/IEC 9126 están soportadas por la herramienta                         |
-| Método de aplicación | Identificar cuántas de las seis características de la ISO/IEC 9126 (Funcionalidad, Fiabilidad, Usabilidad, Eficiencia, Mantenibilidad y Portabilidad) son soportadas                         |
-| Medición fórmula     | X = A/6 , donde A es el número de características cubiertas, y 6 el total                         |
+| Propósito            | Medir cuántas de las características de calidad definidas en la norma ISO/IEC 25010 están soportadas por la herramienta                         |
+| Método de aplicación | Identificar cuántas de las 8 características de calidad del producto de la ISO/IEC 25010 (Adecuación Funcional, Rendimiento, Compatibilidad, Usabilidad, Fiabilidad, Seguridad, Mantenibilidad y Portabilidad)  son soportadas                         |
+| Medición fórmula     | X = A/8 , donde A es el número de características cubiertas, y 8 el total                         |
 | Interpretación       | X <= 1 , un valor mas cercano a 1 tendrá una cobertura mas completa                         |
 | Tipo escala          | Absoluta                         |
 | Tipo medida          | Tanto por ciento. (count/count)                         |
