@@ -112,5 +112,5 @@
 | Medición fórmula     |  Gratuita, Limita, Pago                        |
 | Interpretación       |  Es favorable si la licencia es de pago, tiene más herramientas                        |
 | Tipo escala          |  Nominal                      |
-| Tipo medida          |  Gratis / Limitada / de PAGO                      |
+| Tipo medida          |  Gratis / Limitada / PAGO                      |
 | Fuente de medición   |  Documentación de la Herramienta                            |
