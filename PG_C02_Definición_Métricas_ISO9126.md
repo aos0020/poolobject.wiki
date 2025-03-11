@@ -1,5 +1,5 @@
 
-| Nombre medida 1      | Lenguajes de Programación que Admiten	  |
+| Nombre medida 1      | Lenguaje de programación sobre los que trabajan	  |
 |----------------------|--------------------------|
 | Propósito            | ¿Número de lenguajes soportados por la herramienta?   |
 | Método de aplicación | Conocer el número de lenguajes soportados por la herramienta                         |
@@ -11,7 +11,7 @@
 
 
 
-| Nombre medida 2      | 						  |
+| Nombre medida 2      | Integración con repositorios de gestión de proyectos (Github, Bitbucket, GitLab)|
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -22,7 +22,7 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 3      | 						  |
+| Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud|
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -33,7 +33,7 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 4      | 						  |
+| Nombre medida 4      | Número de métricas de código que calcula|
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -44,7 +44,7 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 5      | 						  |
+| Nombre medida 5      |Número de características ISO/IEC 25000 						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -55,7 +55,7 @@
 | Fuente de medición   |                          |
 
 
-| Nombre medida 6      | 						  |
+| Nombre medida 6      | Configuración de reglas/issue/heurísticas de calidad						  |
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
@@ -65,7 +65,47 @@
 | Tipo medida          |                          |
 | Fuente de medición   |                          |
 
-| Nombre medida 7     | 						  |
+| Nombre medida 7     | Exportación de resultados (cvs/html/xml)|
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 8     | Número de indicadores gráficos con los que trabaja|
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 9     | ¿Análiza la deuda técnica?|
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
+|----------------------|--------------------------|
+| Propósito            |                          |
+| Método de aplicación |                          |
+| Medición fórmula     |                          |
+| Interpretación       |                          |
+| Tipo escala          |                          |
+| Tipo medida          |                          |
+| Fuente de medición   |                          |
+
+| Nombre medida 11     | ¿Qué tipo de licencia tiene la aplicación?|
 |----------------------|--------------------------|
 | Propósito            |                          |
 | Método de aplicación |                          |
