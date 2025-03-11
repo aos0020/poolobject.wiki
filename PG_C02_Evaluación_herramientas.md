@@ -3,7 +3,7 @@
 | Lenguajes Programación Soportados	         |        | 	     |		        |	        | 
 | Integración	         |        | 	     |		        |	        | 
 | Herramienta on Cloud	         |        | 	     |		        |	        | 
-| Número de métricas de código que calcula	         |        | 	     |		        |	[10](https://docs.sonarsource.com/sonarqube-server/10.7/user-guide/code-metrics/metrics-definition/)         | 
+| Número de métricas de código que calcula	         |  [5](https://docs.codacy.com/v9.0/faq/code-analysis/which-metrics-does-codacy-calculate/)      | 	[7](https://hub.codebeat.co/docs/software-quality-metrics)     |	[30](https://docs.velocity.codeclimate.com/en/collections/1706109-metrics-glossary)	        |	[10](https://docs.sonarsource.com/sonarqube-server/10.7/user-guide/code-metrics/metrics-definition/)         | 
 | Número de características ISO/IEC 25000	         |        | 	     |		        |	        | 
 | Configuración de reglas/issue/heurísticas de calidad	         |        | 	     |		        |	        | 
 | Exportación de resultados (cvs/html/xml)	         |        | 	     |		        |	        | 
