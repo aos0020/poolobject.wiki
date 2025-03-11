@@ -87,13 +87,13 @@
 
 | Nombre medida 9     | ¿Análiza la deuda técnica?|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |  Nominal                        |
-| Tipo medida          |  Verdadero /Falso                         |
-| Fuente de medición   |                          |
+| Propósito            | Evaluar y cuantificar el impacto de la deuda técnica en la mantenibilidad y calidad del software.                          |
+| Método de aplicación | Uso de métricas específicas como complejidad ciclomática, duplicación de código, o análisis estructural mediante herramientas automatizadas.                         |
+| Medición fórmula     | Depende del enfoque: puede ser el cálculo del costo de reparación (e.g., puntos de función COSMIC, SQALE Model) o clasificación por severidad de problemas estructurales.                         |
+| Interpretación       | Valores altos indican mayor deuda técnica, lo que implica mayor esfuerzo y costo para su resolución.                         |
+| Tipo escala          | Nominal u ordinal, dependiendo de si se clasifica (e.g., "baja", "media", "alta") o se mide en términos absolutos (e.g., horas o costo).                      |
+| Tipo medida          | Cuantitativa (e.g., costo en dólares, puntos COSMIC o SQALE)                          |
+| Fuente de medición   | Herramientas de análisis estático del código, revisiones manuales o métricas estándares como puntos de función COSMIC,SQALE Model.                         |
 
 | Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |----------------------|--------------------------|
