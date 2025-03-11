@@ -17,7 +17,7 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
+| Tipo escala          |   Absoluta                       |
 | Tipo medida          |   Count                       |
 | Fuente de medición   |                          |
 
@@ -71,7 +71,7 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
+| Tipo escala          |    Absoluta                      |
 | Tipo medida          |   Count                       |
 | Fuente de medición   |                          |
 
@@ -81,8 +81,8 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo escala          |       Absoluta                   |
+| Tipo medida          |       Count                   |
 | Fuente de medición   |                          |
 
 | Nombre medida 9     | ¿Análiza la deuda técnica?|
@@ -91,7 +91,7 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
+| Tipo escala          |  Nominal                        |
 | Tipo medida          |  Verdadero /Falso                         |
 | Fuente de medición   |                          |
 
@@ -101,7 +101,7 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
+| Tipo escala          |  Nominal                        |
 | Tipo medida          |  Verdadero /Falso                        |
 | Fuente de medición   |                          |
 
@@ -111,6 +111,6 @@
 | Método de aplicación |                          |
 | Medición fórmula     |                          |
 | Interpretación       |                          |
-| Tipo escala          |                          |
+| Tipo escala          |    Nominal                      |
 | Tipo medida          |    Gratis / Limitada / de PAGO                      |
 | Fuente de medición   |                          |
