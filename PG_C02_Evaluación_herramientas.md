@@ -2,7 +2,7 @@
 |----------------------------|--------|----------|--------------|-----------|
 | Lenguajes Programación Soportados	         |        | 	     |		        |	        | 
 | Integración	         |        | 	     |		        |	        | 
-| Herramienta on Cloud	         |        | 	     |		        |	        | 
+| Herramienta on Cloud	         | [Cloud](https://docs.codacy.com/enterprise-cloud/github-enterprise-cloud/)       | Cloud	     |Cloud	  		        |Cloud	  	        | 
 | Número de métricas de código que calcula	         |  [5](https://docs.codacy.com/v9.0/faq/code-analysis/which-metrics-does-codacy-calculate/)      | 	[7](https://hub.codebeat.co/docs/software-quality-metrics)     |	[30](https://docs.velocity.codeclimate.com/en/collections/1706109-metrics-glossary)	        |	[10](https://docs.sonarsource.com/sonarqube-server/10.7/user-guide/code-metrics/metrics-definition/)         | 
 | Número de características ISO/IEC 25000	         |  [6/8](https://blog.codacy.com/iso-25010-software-quality-model)      | 6/8	     |	6/8	        |	[7/8](http://www.javiergarzas.com/2013/09/metricas-sonar-1.html)        | 
 | Configuración de reglas/issue/heurísticas de calidad	         |        | 	     |		        |	        | 
