@@ -1,6 +1,6 @@
 |                            | Codacy | Codebeat | Code Climate | SonarQube |
 |----------------------------|--------|----------|--------------|-----------|
-| Lenguajes Programación Soportados	         |        | 	     |	[11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)	        |	        | 
+| Lenguajes Programación Soportados	         |    [49](https://docs.codacy.com/getting-started/supported-languages-and-tools/)    | 	     |	[11](https://docs.codeclimate.com/docs/supported-languages-for-maintainability)	        |	        | 
 | Integración	         |        | 	     |		[1](https://docs.codeclimate.com/docs/github-pull-requests)        |	        | 
 | Herramienta on Cloud	         | [Cloud](https://docs.codacy.com/enterprise-cloud/github-enterprise-cloud/)       | Cloud	     |Cloud	  		        |Cloud	  	        | 
 | Número de métricas de código que calcula	         |  [5](https://docs.codacy.com/v9.0/faq/code-analysis/which-metrics-does-codacy-calculate/)      | 	[7](https://hub.codebeat.co/docs/software-quality-metrics)     |	[35](https://docs.velocity.codeclimate.com/en/collections/1706109-metrics-glossary)	        |	[10](https://docs.sonarsource.com/sonarqube-server/10.7/user-guide/code-metrics/metrics-definition/)         | 
