@@ -112,5 +112,5 @@
 | Medición fórmula     |                          |
 | Interpretación       |                          |
 | Tipo escala          |                          |
-| Tipo medida          |                          |
+| Tipo medida          |    Gratis / Limitada / de PAGO                      |
 | Fuente de medición   |                          |
