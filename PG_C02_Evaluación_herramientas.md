@@ -10,6 +10,6 @@
 | Número de indicadores gráficos con los que trabaja	         |        | 	     |		        |	        | 
 | ¿Análiza la deuda técnica?	         |        | 	     |		        | [SI](https://www.bitegarden.com/como-evaluar-deuda-tecnica-sonarqube)	        | 
 | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?	         |        | 	     |		        |	        | 
-| ¿Qué tipo de licencia tiene la aplicación?	         |        | 	     |[Gratis y Pago](https://codeclimate.com/quality/pricing)		        |	        | 
+| ¿Qué tipo de licencia tiene la aplicación?	         | [Gratis y Pago](https://docs.codacy.com/organizations/changing-your-plan-and-billing/)       | 	     |[Gratis y Pago](https://codeclimate.com/quality/pricing)		        |	        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
