@@ -24,13 +24,13 @@
 
 | Nombre medida 3      | Herramienta independiente o sólo accesible desde servicio on cloud|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
-| Tipo escala          |    Nominal                      |
-| Tipo medida          |    Desktop, Cloud, ambas                     |
-| Fuente de medición   |                          |
+| Propósito            |   Identificar el tipo de acceso que ofrece la herramienta                       |
+| Método de aplicación |   Verificar si la herramienta es de escritorio, cloud o ambas                      |
+| Medición fórmula     |   Desktop, Cloud o Ambos                      |
+| Interpretación       |   Es favorable si la herramienta admite ambas opciones                       |
+| Tipo escala          |   Nominal                      |
+| Tipo medida          |   Desktop, Cloud, ambas                     |
+| Fuente de medición   |   Revisión Documentación Herramienta                       |
 
 
 | Nombre medida 4      | Número de métricas de código que calcula|
