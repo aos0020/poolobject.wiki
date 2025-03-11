@@ -77,13 +77,13 @@
 
 | Nombre medida 8     | Número de indicadores gráficos con los que trabaja|
 |----------------------|--------------------------|
-| Propósito            |                          |
-| Método de aplicación |                          |
-| Medición fórmula     |                          |
-| Interpretación       |                          |
+| Propósito            |  Evaluar el impacto de la deuda técnica en el mantenimiento y evolución del software.                        |
+| Método de aplicación |  Análisis de código, identificación de "olores de código", y seguimiento de prácticas de desarrollo.                        |
+| Medición fórmula     |  Número de indicadores de deuda técnica identificados / Total de líneas de código.                        |
+| Interpretación       |  Cuanto mayor sea el valor, mayor será el impacto negativo de la deuda técnica en el proyecto.                        |
 | Tipo escala          |       Absoluta                   |
 | Tipo medida          |       Count                   |
-| Fuente de medición   |                          |
+| Fuente de medición   |  Herramientas de análisis de código y seguimiento de proyectos.                        |
 
 | Nombre medida 9     | ¿Análiza la deuda técnica?|
 |----------------------|--------------------------|
