@@ -2,22 +2,22 @@
 
 Tras analizar diversos aspectos de **SonarQube**, incluyendo sus métricas, capacidad de exportación, evaluación de deuda técnica y relación con estándares de calidad como **ISO/IEC 25000 y 9126**, se pueden extraer las siguientes extraemos las siguientes conclusiones:
 
-**Es una herramienta avanzada para evaluar la calidad del código **
+**Es una herramienta avanzada para evaluar la calidad del código**
 - Proporciona un análisis estático de código, identificando **bugs, vulnerabilidades etc..**.  
 - Se basa en métricas clave como **complejidad ciclomática, duplicación de código y cobertura de pruebas**.  
 
-**Permite medir y gestionar la deuda técnica con precisión  **
-Utiliza el modelo **SQALE** para calcular la **deuda técnica**, expresando el esfuerzo necesario en **minutos, horas o días de trabajo**.  
-Proporciona un **Maintainability Rating (A-E)** que permite visualizar rápidamente la calidad del código.  
-Su índice de deuda técnica ayuda a los equipos a priorizar la **refactorización del código más problemático**.
+**Permite medir y gestionar la deuda técnica con precisión**
+- Utiliza el modelo **SQALE** para calcular la **deuda técnica**, expresando el esfuerzo necesario en **minutos, horas o días de trabajo**.  
+- Proporciona un **Maintainability Rating (A-E)** que permite visualizar rápidamente la calidad del código.  
+- Su índice de deuda técnica ayuda a los equipos a priorizar la **refactorización del código más problemático**.
 
 **Su cobertura respecto a las características de la ISO/IEC 25000 es amplia, pero no total**
 - Cubre **mantenibilidad, fiabilidad y seguridad** de manera destacada.  
 - Ofrece cierto soporte para **adecuación funcional y compatibilidad**, aunque de manera limitada.  
 - No está diseñado específicamente para medir **usabilidad, eficiencia de rendimiento o portabilidad**.
 
-** Tiene opciones de exportación de resultados: Limitadas, pero funcionales **
-** SonarQube es ideal para proyectos medianos y grandes y excesivo para proyectos pequeños**
+**Tiene opciones de exportación de resultados: Limitadas, pero funcionales**
+**SonarQube es ideal para proyectos medianos y grandes y excesivo para proyectos pequeños**
 
 Como conclusión general SonarQube es una de las herramientas más completas y avanzadas para la evaluación de calidad de código, su enfoque en **deuda técnica, mantenibilidad y seguridad** lo hace ideal para equipos que buscan mejorar la calidad del software a largo plazo.  
 
