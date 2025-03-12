@@ -42,10 +42,10 @@ En resumen, Codacy es sólido para integración DevOps y detección temprana de 
 ## Conclusión de general 
 
 (en construcción)
-**Comparado con otras herramientas, SonarQube ofrece mayor profundidad en el análisis  **
+**Comparado con otras herramientas, SonarQube ofrece mayor profundidad en el análisis**
 - En comparación con **Codacy, Code Climate y Codebeat**, SonarQube ofrece un análisis más exhaustivo y detallado.  
 - Mientras que otras herramientas se enfocan en **mantenibilidad y seguridad**, SonarQube cubre **un espectro más amplio de métricas**.  
 - Sin embargo, **no tiene la misma facilidad de uso o interfaz simplificada** que herramientas como **Code Climate**.
-📌 **No es una herramienta perfecta** y puede requerir configuración avanzada para aprovechar al máximo sus capacidades.  
-📌 Comparado con **Codacy, Code Climate y Codebeat**, SonarQube **es más completo**, pero puede resultar más complejo de implementar en entornos pequeños.
+- No es una herramienta perfecta y puede requerir configuración avanzada para aprovechar al máximo sus capacidades.  
+- Comparado con **Codacy, Code Climate y Codebeat**, SonarQube **es más completo**, pero puede resultar más complejo de implementar en entornos pequeños.
 
