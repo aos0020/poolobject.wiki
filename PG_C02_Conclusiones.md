@@ -36,7 +36,11 @@ Permite definir estándares de calidad personalizados y ofrece dashboards con m�
 En resumen, Codacy es sólido para integración DevOps y detección temprana de problemas, pero podría necesitar complementarse con herramientas especializadas en seguridad.
 
 ## Conclusiones Code Climate
+Después de analizar Code Climate, destaca porque es una herramienta eficaz para evaluar la calidad del código, especialmente en términos de mantenibilidad, deuda técnica y cobertura de pruebas. Al estar basada en la nube, ofrece una integración fluida con plataformas populares como GitHub y GitLab, lo que facilita su implementación en proyectos colaborativos.
 
+Una de sus fortalezas es la capacidad de proporcionar métricas claras y visualizaciones sobre el estado del código, permitiendo a los equipos identificar rápidamente áreas problemáticas. Code Climate también permite gestionar revisiones manuales y marcar falsos positivos, lo que contribuye a mantener la precisión de los resultados.
+
+Sin embargo, presenta algunas limitaciones. Aunque permite la exportación de resultados en formato HTML, no soporta directamente formatos como CSV o XML, lo que podría ser un inconveniente para algunos usuarios que necesiten esos formatos. Además, aunque la herramienta proporciona buenas métricas y análisis, su personalización es algo limitada en comparación con otras alternativas disponibles en el mercado.
 
 
 ## Conclusión de general 
