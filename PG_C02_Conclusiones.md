@@ -69,11 +69,15 @@ Sin embargo, presenta algunas limitaciones. Aunque permite la exportación de re
 
 ## Conclusión de general 
 
-(en construcción)
-**Comparado con otras herramientas, SonarQube ofrece mayor profundidad en el análisis**
-- En comparación con **Codacy, Code Climate y Codebeat**, SonarQube ofrece un análisis más exhaustivo y detallado.  
-- Mientras que otras herramientas se enfocan en **mantenibilidad y seguridad**, SonarQube cubre **un espectro más amplio de métricas**.  
-- Sin embargo, **no tiene la misma facilidad de uso o interfaz simplificada** que herramientas como **Code Climate**.
-- No es una herramienta perfecta y puede requerir configuración avanzada para aprovechar al máximo sus capacidades.  
-- Comparado con **Codacy, Code Climate y Codebeat**, SonarQube **es más completo**, pero puede resultar más complejo de implementar en entornos pequeños.
+El análisis de SonarQube, Codebeat, Codacy y Code Climate ha permitido evaluar distintas herramientas de análisis estático de código, cada una con características particulares que las hacen más adecuadas según el contexto del proyecto.
+
+SonarQube destaca como la solución más completa y avanzada, ofreciendo un análisis exhaustivo basado en métricas clave como complejidad ciclomática, duplicación de código y cobertura de pruebas. Su enfoque en deuda técnica y alineación con estándares ISO/IEC 25000 lo convierten en una opción ideal para proyectos medianos y grandes, aunque puede resultar excesivo para proyectos pequeños.
+
+Codebeat se posiciona como una alternativa ligera y accesible en la nube, con una interfaz amigable y un enfoque visual para la evaluación del código. Sin embargo, su capacidad de personalización y exportación de resultados es limitada, y su desarrollo está a cargo de un equipo pequeño, lo que podría afectar su evolución a largo plazo.
+
+Codacy se destaca en integración con flujos DevOps, proporcionando métricas relevantes como code smells, vulnerabilidades y cobertura de tests. Su capacidad para definir estándares de calidad personalizados y su disponibilidad tanto en la nube como en versión autoalojada lo hacen una opción versátil, aunque en bases de código grandes puede presentar tiempos de análisis prolongados.
+
+Code Climate sobresale por su facilidad de integración con plataformas de control de versiones y su enfoque en mantenibilidad y deuda técnica. Ofrece métricas claras y visualizaciones intuitivas, aunque su personalización es algo limitada y sus opciones de exportación de datos podrían mejorarse.
+
+Por tanto, llegamos a la conclusión de que la elección de la herramienta más adecuada dependerá de las necesidades específicas del proyecto. Mientras que SonarQube y Codacy son opciones robustas para proyectos grandes y con requisitos estrictos de calidad, Codebeat y Code Climate pueden ser soluciones más ágiles y accesibles para equipos que prioricen la facilidad de uso e integración con plataformas en la nube.
 
