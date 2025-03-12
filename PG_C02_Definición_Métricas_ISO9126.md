@@ -69,21 +69,21 @@
 |----------------------|--------------------------|
 | Propósito            |  El propósito es evaluar cómo la deuda técnica afecta el mantenimiento y la evolución del software.                        |
 | Método de aplicación |  Se utiliza el análisis de código para identificar "olores de código" y seguir prácticas de desarrollo que puedan generar deuda técnica.                        |
-| Medición fórmula     |  Una posible fórmula es calcular el número de líneas de código afectadas por la deuda técnica dividido por el total de líneas de código. Esto da una idea del porcentaje del código que requiere revisión.                        |
+| Medición fórmula     | X = A / B, donde A es el número de líneas de código afectadas por la deuda técnica y B es el total de líneas de código.                       |
 | Interpretación       |  Un valor más alto indica un mayor impacto negativo de la deuda técnica en el proyecto, lo que puede retrasar futuras actualizaciones o mejoras.                        |
-| Tipo escala          |  La escala es absoluta, ya que se mide en términos de cantidad de código afectado.                      |
-| Tipo medida          |  El tipo de medida es "Count", ya que se cuenta el número de líneas de código involucradas.                       |
-| Fuente de medición   |  Las herramientas de análisis de código y seguimiento de proyectos son las fuentes principales para medir la deuda técnica.                        |
+| Tipo escala          |  Absoluta                     |
+| Tipo medida          |  Count                       |
+| Fuente de medición   |  Revisión Documentación Herramienta.                       |
 
 | Nombre medida 8     | Número de indicadores gráficos con los que trabaja|
 |----------------------|--------------------------|
 | Propósito            |  Evaluar el impacto de la deuda técnica en el mantenimiento y evolución del software.                        |
 | Método de aplicación |  Análisis de código, identificación de "olores de código", y seguimiento de prácticas de desarrollo.                        |
-| Medición fórmula     |  Número de indicadores de deuda técnica identificados / Total de líneas de código.                        |
+| Medición fórmula     |  X = A / B, donde A es el número de indicadores de deuda técnica identificados y B es el total de líneas de código.                        |
 | Interpretación       |  Cuanto mayor sea el valor, mayor será el impacto negativo de la deuda técnica en el proyecto.                        |
 | Tipo escala          |       Absoluta                   |
 | Tipo medida          |       Count                   |
-| Fuente de medición   |  Herramientas de análisis de código y seguimiento de proyectos.                        |
+| Fuente de medición   |  Revisión Documentación Herramienta.                        |
 
 | Nombre medida 9     | ¿Análiza la deuda técnica?|
 |----------------------|--------------------------|
