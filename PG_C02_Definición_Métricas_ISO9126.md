@@ -89,11 +89,11 @@
 |----------------------|--------------------------|
 | Propósito            | Evaluar y cuantificar el impacto de la deuda técnica en la mantenibilidad y calidad del software.                          |
 | Método de aplicación | Uso de métricas específicas como complejidad ciclomática, duplicación de código, o análisis estructural mediante herramientas automatizadas.                         |
-| Medición fórmula     | Depende del enfoque: puede ser el cálculo del costo de reparación (e.g., puntos de función COSMIC, SQALE Model) o clasificación por severidad de problemas estructurales.                         |
-| Interpretación       | Valores altos indican mayor deuda técnica, lo que implica mayor esfuerzo y costo para su resolución.                         |
+| Medición fórmula     | Determinar si la herramienta calcula deuda técnica.                        |
+| Interpretación       | SI/NO    (SI= Mide la deuda No = No la mide)  |
 | Tipo escala          | Nominal                     |
-| Tipo medida          | Verdadero /Falso                        |
-| Fuente de medición   | Herramientas de análisis estático del código, revisiones manuales o métricas estándares como puntos de función COSMIC,SQALE Model.                         |
+| Tipo medida          |  Verdadero /Falso                  |
+| Fuente de medición   | Documentación de la Herramienta                       |
 
 | Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |----------------------|--------------------------|
