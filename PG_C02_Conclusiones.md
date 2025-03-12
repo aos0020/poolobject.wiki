@@ -1,5 +1,25 @@
 ## Conclusiones SonarQube
 
+Tras analizar diversos aspectos de **SonarQube**, incluyendo sus métricas, capacidad de exportación, evaluación de deuda técnica y relación con estándares de calidad como **ISO/IEC 25000 y 9126**, se pueden extraer las siguientes extraemos las siguientes conclusiones:
+
+**Es una herramienta avanzada para evaluar la calidad del código **
+- Proporciona un análisis estático de código, identificando **bugs, vulnerabilidades etc..**.  
+- Se basa en métricas clave como **complejidad ciclomática, duplicación de código y cobertura de pruebas**.  
+
+**Permite medir y gestionar la deuda técnica con precisión  **
+Utiliza el modelo **SQALE** para calcular la **deuda técnica**, expresando el esfuerzo necesario en **minutos, horas o días de trabajo**.  
+Proporciona un **Maintainability Rating (A-E)** que permite visualizar rápidamente la calidad del código.  
+Su índice de deuda técnica ayuda a los equipos a priorizar la **refactorización del código más problemático**.
+
+**Su cobertura respecto a las características de la ISO/IEC 25000 es amplia, pero no total**
+- Cubre **mantenibilidad, fiabilidad y seguridad** de manera destacada.  
+- Ofrece cierto soporte para **adecuación funcional y compatibilidad**, aunque de manera limitada.  
+- No está diseñado específicamente para medir **usabilidad, eficiencia de rendimiento o portabilidad**.
+
+** Tiene opciones de exportación de resultados: Limitadas, pero funcionales **
+** SonarQube es ideal para proyectos medianos y grandes y excesivo para proyectos pequeños**
+
+Como conclusión general SonarQube es una de las herramientas más completas y avanzadas para la evaluación de calidad de código, su enfoque en **deuda técnica, mantenibilidad y seguridad** lo hace ideal para equipos que buscan mejorar la calidad del software a largo plazo.  
 
 ## Conclusiones Codebeat
 
@@ -20,3 +40,12 @@ En resumen, Codacy es sólido para integración DevOps y detección temprana de 
 
 
 ## Conclusión de general 
+
+(en construcción)
+**Comparado con otras herramientas, SonarQube ofrece mayor profundidad en el análisis  **
+- En comparación con **Codacy, Code Climate y Codebeat**, SonarQube ofrece un análisis más exhaustivo y detallado.  
+- Mientras que otras herramientas se enfocan en **mantenibilidad y seguridad**, SonarQube cubre **un espectro más amplio de métricas**.  
+- Sin embargo, **no tiene la misma facilidad de uso o interfaz simplificada** que herramientas como **Code Climate**.
+📌 **No es una herramienta perfecta** y puede requerir configuración avanzada para aprovechar al máximo sus capacidades.  
+📌 Comparado con **Codacy, Code Climate y Codebeat**, SonarQube **es más completo**, pero puede resultar más complejo de implementar en entornos pequeños.
+
