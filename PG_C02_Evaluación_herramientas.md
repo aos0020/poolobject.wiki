@@ -9,7 +9,7 @@
 | Exportación de resultados (cvs/html/xml)	         |   [1](https://docs.codacy.com/organizations/managing-security-and-risk/#exporting-the-security-item-list)     | 	 0    |		0        |	 [2](https://community.sonarsource.com/t/how-to-export-the-sonarqube-analysis-report-to-pdf-or-excel-file/12894)       | 
 | Número de indicadores gráficos con los que trabaja	         |        | 	     |		        |	        | 
 | ¿Análiza la deuda técnica?	         |        | 	[SI](https://codebeat.co/case-studies/perk)     |		        | [SI](https://www.bitegarden.com/como-evaluar-deuda-tecnica-sonarqube)	        | 
-| ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?	         |        | 	     |		        |	        | 
-| ¿Qué tipo de licencia tiene la aplicación?	         | [Gratis y Pago](https://docs.codacy.com/organizations/changing-your-plan-and-billing/)       | [Gratis y Pago](https://hub.codebeat.co/docs/free-vs-paid-account)	     |[Gratis y Pago](https://codeclimate.com/quality/pricing)		        |	        | 
+| ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?	         |        | 	     |		        |	[SI](https://docs.sonarsource.com/sonarqube-cloud/improving/pull-request-analysis/)        | 
+| ¿Qué tipo de licencia tiene la aplicación?	         | [Gratis y Pago](https://docs.codacy.com/organizations/changing-your-plan-and-billing/)       | [Gratis y Pago](https://hub.codebeat.co/docs/free-vs-paid-account)	     |[Gratis y Pago](https://codeclimate.com/quality/pricing)		        | [Limitada y Pago](https://www.sonarsource.com/plans-and-pricing/)        | 
 
 ** Añadir en la cabecera un enlace a un vídeo generado por el grupo de estudiantes donde se expliquen los valores de las medidas. En el vídeo deberían participar todos los integrantes del grupo. 
