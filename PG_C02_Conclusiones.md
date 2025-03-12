@@ -6,7 +6,8 @@
 
 
 ## Conclusiones Codacy
-Codacy es una herramienta robusta para la gestión automatizada de la calidad del código, destacando en integración con flujos de trabajo modernos y análisis estático multifacético. Ofrece soporte para múltiples lenguajes y está disponible tanto en la nube como en versión autoalojada.
+
+Codacy es una herramienta robusta para la gestión automatizada de la calidad del código, destacando en integración con flujos de trabajo modernos y análisis estático. Ofrece soporte para múltiples lenguajes y está disponible tanto en la nube como en versión autoalojada.
 
 Se integra nativamente con GitHub, GitLab y Bitbucket, facilitando la colaboración entre equipos. Calcula métricas como code smells, vulnerabilidades y cobertura de tests, alineándose con estándares ISO/IEC 25000.
 
