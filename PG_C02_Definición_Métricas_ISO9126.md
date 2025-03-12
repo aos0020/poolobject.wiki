@@ -77,12 +77,12 @@
 
 | Nombre medida 8     | Número de indicadores gráficos con los que trabaja|
 |----------------------|--------------------------|
-| Propósito            |  Evaluar el impacto de la deuda técnica en el mantenimiento y evolución del software.                        |
-| Método de aplicación |  Análisis de código, identificación de "olores de código", y seguimiento de prácticas de desarrollo.                        |
-| Medición fórmula     |  X = A / B, donde A es el número de indicadores de deuda técnica identificados y B es el total de líneas de código.                        |
-| Interpretación       |  Cuanto mayor sea el valor, mayor será el impacto negativo de la deuda técnica en el proyecto.                        |
+| Propósito            |  Conocer el número de indicadores gráficos de la herramienta.                        |
+| Método de aplicación | Determinar el número de indicadores gráficos           |
+| Medición fórmula     |  NumInd = Numero de Indicadores |
+| Interpretación       |  0 <= Num_Ind , (cuanto mayor sea Num Ind , mejor      |
 | Tipo escala          |       Absoluta                   |
-| Tipo medida          |       Count                   |
+| Tipo medida          |  Count                   |
 | Fuente de medición   |  Revisión Documentación Herramienta.                        |
 
 | Nombre medida 9     | ¿Análiza la deuda técnica?|
