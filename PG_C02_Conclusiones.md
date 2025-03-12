@@ -38,7 +38,7 @@ Codebeat.co es una herramienta en la nube de revisión de código estático auto
 
 Codebeat utiliza dos indicadores principales para medir la calidad del software:
 
-1. **Indicador GPA americano**: Un valor general del proyecto que va de 0 a 4.
+1. **Indicador GPA americano**: Un valor general del proyecto que va de 0 a 4. Ver: https://en.wikipedia.org/wiki/Academic_grading_in_the_United_States
 2. **Índice ABC**: Basado en la medición de 7 características del código, incluyendo desde la complejidad ciclomática hasta la duplicación de código. Se utiliza en diferentes namespaces del proyecto.
 
 ### Funcionalidad
