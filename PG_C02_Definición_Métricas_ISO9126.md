@@ -80,7 +80,7 @@
 | Propósito            |  Conocer el número de indicadores gráficos de la herramienta.                        |
 | Método de aplicación | Determinar el número de indicadores gráficos           |
 | Medición fórmula     |  NumInd = Numero de Indicadores |
-| Interpretación       |  0 <= Num_Ind , (cuanto mayor sea Num Ind , mejor      |
+| Interpretación       |  0 <= Num_Ind , (cuanto mayor sea Num_Ind , mejor      |
 | Tipo escala          |       Absoluta                   |
 | Tipo medida          |  Count                   |
 | Fuente de medición   |  Revisión Documentación Herramienta.                        |
@@ -98,9 +98,9 @@
 | Nombre medida 10     | ¿Gestiona las revisiones manuales y falsos positivos detectados por la aplicación?|
 |----------------------|--------------------------|
 | Propósito            |  Evaluar la capacidad del software para gestionar revisiones manuales y minimizar los falsos positivos, asegurando la precisión y eficiencia en los procesos de revisión.                        |
-| Método de aplicación |  Uso de herramientas automatizadas para identificar falsos positivos y realizar un seguimiento de las revisiones manuales, complementado con auditorías y pruebas para verificar su efectividad.                        |
-| Medición fórmula     |  Número de falsos positivos detectados / Total de alertas generadas. Adicionalmente, porcentaje de revisiones manuales gestionadas correctamente.                        |
-| Interpretación       |  Un menor porcentaje de falsos positivos indica mayor precisión del sistema. Una alta proporción de revisiones manuales correctamente gestionadas refleja un control efectivo del proceso.                        |
+| Método de aplicación |  Determinar si la herramienta permite revisiones. |
+| Medición fórmula     |  SI/NO |
+| Interpretación       |  Si: Permite Revisiones , NO : No permite revisiones.                      |
 | Tipo escala          |  Nominal                        |
 | Tipo medida          |  Verdadero /Falso                        |
 | Fuente de medición   |  Herramientas de análisis estático del código, sistemas de gestión de revisiones, y auditorías manuales.                        |
