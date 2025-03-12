@@ -68,7 +68,7 @@
 | Nombre medida 7     | Exportación de resultados (cvs/html/xml)|
 |----------------------|--------------------------|
 | Propósito            |  El propósito es evaluar cómo la deuda técnica afecta el mantenimiento y la evolución del software.                        |
-| Método de aplicación |  Se utiliza el análisis de código para identificar "olores de código" y seguir prácticas de desarrollo que puedan generar deuda técnica.                        |
+| Método de aplicación |  Se utiliza el análisis de código para identificar señales de alerta en el código y seguir prácticas de desarrollo que puedan generar deuda técnica.                        |
 | Medición fórmula     | X = A / B, donde A es el número de líneas de código afectadas por la deuda técnica y B es el total de líneas de código.                       |
 | Interpretación       |  Un valor más alto indica un mayor impacto negativo de la deuda técnica en el proyecto, lo que puede retrasar futuras actualizaciones o mejoras.                        |
 | Tipo escala          |  Absoluta                     |
