@@ -25,7 +25,7 @@ Como conclusión general SonarQube es una de las herramientas más completas y a
 
 Codebeat.co es una herramienta en la nube de revisión de código estático automatizada para aplicaciones. 
 
-## Características principales
+# Características principales
 
 - **Análisis estático de código**: Para múltiples lenguajes de programación, como Swift, Objective-C, Go, Ruby, Python, Java, Kotlin, Javascript, Typescript y Elixir.
 - **Soporte para proyectos autoalojados**.
@@ -34,18 +34,18 @@ Codebeat.co es una herramienta en la nube de revisión de código estático auto
 - **Integración con plataformas de control de versiones**: Como GitHub, GitLab y Bitbucket.
 - **Interfaz fácil de usar**: Que simplifica el proceso de revisión de código.
 
-## Medición de calidad
+# Medición de calidad
 
 Codebeat utiliza dos indicadores principales para medir la calidad del software:
 
 1. **Indicador GPA americano**: Un valor general del proyecto que va de 0 a 4.
 2. **Índice ABC**: Basado en la medición de 7 características del código, incluyendo desde la complejidad ciclomática hasta la duplicación de código. Se utiliza en diferentes namespaces del proyecto.
 
-## Funcionalidad
+# Funcionalidad
 
 Es una herramienta diseñada para visualizar en la web (en su versión gratuita) y hacer seguimiento de los problemas de calidad del código de un proyecto. Ayuda a los desarrolladores a mejorar la calidad del código, identificar problemas potenciales y mantener buenas prácticas de programación de manera automatizada.
 
-## Desarrollo y mantenimiento
+# Desarrollo y mantenimiento
 
 Codebeat es un proyecto mantenido por solo dos programadores, lo que sugiere que tiene potencial para mejoras y expansión en el futuro.
 
