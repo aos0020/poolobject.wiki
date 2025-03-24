@@ -4,10 +4,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
-| Alumno1/Grupo1   | Componente 12                                        |              |
-| Alumno1/Grupo1   | Componente 13                                        |              |
-| Alumno1/Grupo1   | Componente 14                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/dperezcabrera/jpoker              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/davidwinter/java-blackjack                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/naofum/Simple-Solitaire                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | [Componente 14](https://github.com/haimadrian/Android-TexasHoldemPokerOnline)                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
