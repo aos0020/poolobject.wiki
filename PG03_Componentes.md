@@ -7,7 +7,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Ángel Ortiz de Lejarazu Sánchez   | https://github.com/dperezcabrera/jpoker              |
 | Ángel Ortiz de Lejarazu Sánchez   | https://github.com/davidwinter/java-blackjack                                        |              |
 | Ángel Ortiz de Lejarazu Sánchez   | https://github.com/naofum/Simple-Solitaire                                        |              |
-| Ángel Ortiz de Lejarazu Sánchez   | [Componente 14](https://github.com/haimadrian/Android-TexasHoldemPokerOnline)                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/CSRessel/catan)                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
