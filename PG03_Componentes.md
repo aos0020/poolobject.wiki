@@ -13,10 +13,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno2/Grupo2   | Componente 21                                        |              |
-| Alumno2/Grupo2   | Componente 22                                        |              |
-| Alumno2/Grupo2   | Componente 23                                        |              |
-| Alumno2/Grupo2   | Componente 24                                        |              |
+| Mario Marcilla Moreno   | Componente 21                                        |              |
+| Mario Marcilla Moreno   | Componente 22                                        |              |
+| Mario Marcilla Moreno   | Componente 23                                        |              |
+| Mario Marcilla Moreno    | Componente 24                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
