@@ -33,10 +33,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno4/Grupo4   | Componente 41                                        |              |
-| Alumno4/Grupo4   | Componente 42                                        |              |
-| Alumno4/Grupo4   | Componente 43                                        |              |
-| Alumno4/Grupo4   | Componente 44                                        |              |
+| Santiago Peris Bartual | Componente 41                                        |              |
+| Santiago Peris Bartual | Componente 42                                        |              |
+| Santiago Peris Bartual | Componente 43                                        |              |
+| Santiago Peris Bartual | Componente 44                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
