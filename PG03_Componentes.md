@@ -13,10 +13,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Mario Marcilla Moreno   | Componente 21                                        |              |
-| Mario Marcilla Moreno   | Componente 22                                        |              |
-| Mario Marcilla Moreno   | Componente 23                                        |              |
-| Mario Marcilla Moreno    | Componente 24                                        |              |
+| Mario Marcilla Moreno   | https://github.com/moneymanagerex/android-money-manager-ex                                        |              |
+| Mario Marcilla Moreno   | https://github.com/MegaMek/mekhq                                        |              |
+| Mario Marcilla Moreno   | https://github.com/ciceromsjr/myfinancesplugin                                        |              |
+| Mario Marcilla Moreno    | https://github.com/badernageral/bgfinancas                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
