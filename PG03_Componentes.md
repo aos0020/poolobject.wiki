@@ -33,10 +33,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Santiago Peris Bartual | https://github.com/ttsu/tictactoe-java                                   |              |
-| Santiago Peris Bartual | https://github.com/hexadeciman/Snake                                     |              |
-| Santiago Peris Bartual | https://github.com/janbodnar/Java-Tetris-Game                                       |              |
-| Santiago Peris Bartual | https://github.com/agile-galicia/3enraya                                        |              |
+| Santiago Peris Bartual | https://github.com/zeevolution/hotel-reservation                                  |              |
+| Santiago Peris Bartual | https://github.com/mjstewart/hotel-reservation-springmvc                                   |              |
+| Santiago Peris Bartual | https://github.com/AbdelrahmanBayoumi/HotelFX                                     |              |
+| Santiago Peris Bartual | https://github.com/HouariZegai/HotelReservationSystem                                      |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
