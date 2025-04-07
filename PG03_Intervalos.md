@@ -21,16 +21,16 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | 
 |------------------|----------|
-|                  |          |
+|                  |  1-1        |
 |                  |          |
 |                  |          |
 |                  |          |
 
 ### Métricas de Componente
 
-| Nombre apellidos |   TLLOC  |
+| Nombre apellidos |   TLOC  |
 |------------------|----------|
-|                  |          |
+|                  | 4798-6879.7         |
 |                  |          |
 |                  |          |
 |                  |          |
