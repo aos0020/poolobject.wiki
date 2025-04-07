@@ -23,10 +23,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno3/Grupo3   | Componente 31                                        |              |
-| Alumno3/Grupo3   | Componente 32                                        |              |
-| Alumno3/Grupo3   | Componente 33                                        |              |
-| Alumno3/Grupo3   | Componente 34                                        |              |
+| José Carlos Chico Mena   | https://github.com/kiprenko/enotes                                        |              |
+| José Carlos Chico Mena   | https://github.com/Alvaro-Rubina/Notes-Manager                                        |              |
+| José Carlos Chico Mena   | https://github.com/Dinushawh/Password-and-Notes-Manager                                        |              |
+| José Carlos Chico Mena   | https://github.com/CabelloIsaac/4geeksNotesManager                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
