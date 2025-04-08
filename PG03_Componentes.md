@@ -4,10 +4,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/dperezcabrera/jpoker              |
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/davidwinter/java-blackjack                                        |              |
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/naofum/Simple-Solitaire                                        |              |
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/CSRessel/catan)                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/source-Wizard/ID-SmartTracker              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/amro2409/facerecognizeapp                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/aserbao/AndroidCamera                                        |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/fnofi/Emotion-recognition                                        |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
