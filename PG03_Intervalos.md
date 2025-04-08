@@ -21,7 +21,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | 
 |------------------|----------|
-|                  |  1-1        |
+|                  |  1-3        |
 |                  |          |
 |                  |          |
 |                  |          |
@@ -30,7 +30,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   TLOC  |
 |------------------|----------|
-|                  | 4798-6879.7         |
+|                  | 5423.25-18407,5         |
 |                  |          |
 |                  |          |
 |                  |          |
