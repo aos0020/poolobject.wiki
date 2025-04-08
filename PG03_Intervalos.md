@@ -33,7 +33,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                  | 5423.25-18407,5         |
 |                  |          |
 |                  |          |
-|                  |          |
+|                  | 487.5 - 1615.5         |
 
 
 *Foro : Sugiero que para estimar la característica de tamaño utilicemos TLOC (Total Lines of Code) en lugar de TLLOC (Total Logical Lines of Code) 
