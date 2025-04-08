@@ -5,14 +5,14 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   CBO|   CBOI|   DIT|   LCOM5|   NA|    NLA|  NLM|
 |------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |0.75-1.25 | 0-0     |  0-0 |   1-1,25   | 0-0  |  0-0     |   1-2.25       |
+| Ángel Ortiz de Lejarazu Sánchez                 |0.75-1.25 | 0-0     |  0-0 |   1-1,25   | 0-0  |  0-0     |   1-2.25       |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 
 | Nombre apellidos |   NLPA|   NLPM|   NM|   NOC|   NPA|    NPM|  RFC|  WMC|
 |------------------|---------|---------|---------|---------|---------|---------|----------|----------|
-|                  |  0-0    |     1-2 | 1-2.5 |  0-0 | 0-0     | 1-2.75     |  1.75-2.5     | 1-4.8         |
+|Ángel Ortiz de Lejarazu Sánchez                  |  0-0    |     1-2 | 1-2.5 |  0-0 | 0-0     | 1-2.75     |  1.75-2.5     | 1-4.8         |
 |                  |         |         |         |         |         |         |          |          |
 |                  |         |         |         |         |         |         |          |          |
 |                  |         |         |         |         |         |         |          |          |
@@ -21,7 +21,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   McCC   | 
 |------------------|----------|
-|                  |  1-3        |
+| Ángel Ortiz de Lejarazu Sánchez                 |  1-3        |
 |                  |          |
 |                  |          |
 |                  |          |
@@ -30,7 +30,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 | Nombre apellidos |   TLOC  |
 |------------------|----------|
-|                  | 5423.25-18407,5         |
+| Ángel Ortiz de Lejarazu Sánchez                 | 5423.25-18407,5         |
 |                  |          |
 |                  |          |
 |                  | 487.5 - 1615.5         |
