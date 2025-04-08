@@ -3,14 +3,14 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 
 ### Métricas de clases
 
-| Nombre apellidos |   WMC   |   DIT|   NOC|   CBO|   CBOI|    RFC|  LCOM5|
+| Nombre apellidos |   CBO|   CBOI|   DIT|   LCOM5|   NA|    NLA|  NLM|
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 |                  |3.5-16.0 | 0-0     |  0-0 |   1-4,25   | 0-0  |  3.9-11.9     |   1-1.25       |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 
-| Nombre apellidos |   NM    |   NPM   |   NLM   |   NLPM  |   NA    |    NPA  |  NLA     |  NLPA|
+| Nombre apellidos |   NLPA|   NLPM|   NM|   NOC|   NPA|    NPM|  RFC|  WMC|
 |------------------|---------|---------|---------|---------|---------|---------|----------|----------|
 |                  |  1-9    |     1-8 | 1-8.25 |  1-6.82 | 0-0     | 0-0     |  0-0     | 0-0         |
 |                  |         |         |         |         |         |         |          |          |
