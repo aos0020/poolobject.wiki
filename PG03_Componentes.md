@@ -36,7 +36,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Santiago Peris Bartual | https://github.com/zeevolution/hotel-reservation                                  |              |
 | Santiago Peris Bartual | https://github.com/mjstewart/hotel-reservation-springmvc                                   |              |
 | Santiago Peris Bartual | https://github.com/AbdelrahmanBayoumi/HotelFX                                     |              |
-| Santiago Peris Bartual | https://github.com/HouariZegai/HotelReservationSystem                                      |              |
+| Santiago Peris Bartual | https://github.com/Amine-Smahi/Material-Hotel-Management-System                                 |              |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
