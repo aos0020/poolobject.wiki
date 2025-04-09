@@ -41,7 +41,7 @@ Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes 
 | Nombre apellidos |   McCC   | 
 |------------------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 |  1-3        |
-|                  |          |
+| Mario Marcilla Moreno                 |  0-1        |
 |                  |          |
 |                  |          |
 
