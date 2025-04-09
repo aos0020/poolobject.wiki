@@ -43,7 +43,7 @@ Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes 
 | Ángel Ortiz de Lejarazu Sánchez                 |  1-3        |
 | Mario Marcilla Moreno                 |  0-1        |
 | Jose Carlos Chico Mena                 |  1-2        |
-| Santiago Peris Bartual                 |          |
+| Santiago Peris Bartual                 |   1-2       |
 
 ### Métricas de Componente
 
