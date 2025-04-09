@@ -16,7 +16,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Mario Marcilla Moreno   | https://github.com/MegaMek/mekhq                                        |  207541            |
 | Mario Marcilla Moreno   | https://github.com/ciceromsjr/myfinancesplugin                                        |  10135            |
 | Mario Marcilla Moreno    | https://github.com/badernageral/bgfinancas                                        |  32836            |
-|                  | Suma total de TLLOC                                  |    250.708        |
+|                  | Suma total de TLLOC                                  |    250708        |
 
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
