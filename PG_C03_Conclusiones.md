@@ -47,11 +47,68 @@ En dos casos (ambos en el cuartil Q3 de los proyectos 2 y 4), la métrica LCOM5 
 Esto sugiere que esas clases tienen métodos que no comparten suficientes atributos, lo cual puede ser síntoma de responsabilidades mal definidas.  
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 2
-Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
+
+**1. MÉTRICAS DE CLASE (ENTIDADES DE CLASE)**
+
+A. ACOPLAMIENTO
+  - CBO (Coupling Between Objects): 0.9375 - 5.75
+  * Umbral aceptable < 5. Valores > 5 indican alto acoplamiento. Anómalo > 5.75- CBOI (Coupling Between Objects Inverso): 0 - 0
+  * Las clases no son utilizadas por otras. Puede deberse a clases internas o no utilizadas.
+ B. HERENCIA
+  - DIT (Depth of Inheritance Tree): 0 - 0.25
+  * Prácticamente sin herencia. Profundidad muy baja.- NOC (Number of Children): 0 - 0
+  * Ninguna subclase detectada. Diseño basado en composición.
+ C. COHESIÓN
+  - LCOM5 (Lack of Cohesion in Methods): 1 - 2
+  * Valores cercanos a 0 indican alta cohesión. Valores > 2 serían negativos. Rango aceptable.
+ D. TAMAÑO Y VISIBILIDAD
+  - NA / NLA / NPA / NLPA (Nº de atributos totales, locales, públicos): 0 - 0
+  * No se detectan atributos públicos. Buen encapsulamiento.
+  - NM (Número de métodos): 1.75 - 15.125
+  * Tamaño moderado. Anómalos si > 20.
+  - NLM (Métodos locales): 1.75 - 9
+  - NPM / NLPM (Métodos públicos): 1.75 - 12 / 1 - 6.75
+  * Rango razonable para diseño orientado a objetos.
+ E. COMPLEJIDAD
+  - RFC (Response for Class): 2 - 18.75
+  * Indica cuántos métodos puede ejecutar una clase. Rango moderado. Anómalo si > 20.
+  - WMC (Weighted Methods per Class): 2.625 - 15.25
+  * Medida de complejidad total. Aceptable si < 20. Anómalo > 20.
+
+**2. MÉTRICAS DE MÉTODO (ENTIDADES DE MÉTODO)**
+
+  - McCC (Complejidad ciclomática de McCabe): 0 - 1
+  * Muy baja complejidad. Ideal < 10. Ningún valor anómalo.
+
+**3. MÉTRICAS DE COMPONENTE (TAMAÑO GLOBAL) **
+
+  - TLOC (Total Lines of Code): 13,517.5 - 132,352.5
+  * Tres proyectos bajo 50k LOC. Uno supera 100k (mekhq). Anómalo si > 100,000 líneas.
+
+**ANÁLISIS POR CARACTERÍSTICA DE ENTIDAD**
+  - Tamaño: Moderado en métodos y clases.ç
+  - Proyecto mekhq es notablemente más grande.
+  - Complejidad: Baja en métodos, moderada en clases. Ninguna clase individualmente preocupante.
+  - Herencia: Inexistente. Diseño basado en composición.
+  - Acoplamiento: CBO alto en algunas clases (>5.75). Potencial fragilidad.
+  - Cohesión: Adecuada (LCOM5 entre 1 y 2).
+  - Visibilidad: Alta encapsulación. No hay atributos públicos.
+
+**VALORES ANÓMALOS DETECTADOS**
+ 1. CBO > 5.75 -> Clases muy acopladas. Aumentan dependencia entre componentes.
+ 2. RFC > 18.75 -> Clases con muchas respuestas posibles. Difíciles de testear.
+ 3. WMC > 15.25 -> Clases con elevada carga de responsabilidad.
+ 4. TLOC > 100,000 -> Código muy extenso. Potencialmente difícil de mantener.
+
+**CONCLUSIONES FINALES**
+ Los proyectos analizados se encuentran en rangos aceptables de calidad estructural. La encapsulación es muy buena,
+ y la complejidad se mantiene controlada en su mayoría. Se detectan algunos valores fuera de umbrales recomendables
+ en acoplamiento y tamaño total del código en el caso de mekhq. La herencia apenas se utiliza, lo que puede indicar una
+ preferencia por composición. No se han detectado métodos excesivamente complejos.
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3
-
+Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
 
 
 
