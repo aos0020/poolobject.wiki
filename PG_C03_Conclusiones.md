@@ -141,9 +141,11 @@ Del mismo modo, WMC se mantiene en un rango bajo (2.18 a 10), lo cual implica qu
 La complejidad ciclomática McCC va de 1 a 2. Estos valores se encuentran muy por debajo del umbral preocupante (10), lo que sugiere que los métodos son sencillos y directos. La legibilidad y la facilidad para realizar pruebas se ven favorecidas por esta simplicidad.
 
 * **3. Métricas del sistema**
+
 El proyecto tiene un tamaño reducido, con líneas de código totales (TLOC) que oscilan entre 487.5 y 1615.5. Esto sitúa al sistema en una escala muy contenida, sobre todo si se compara con otros proyectos que superan las 50,000 líneas. Esta dimensión facilita el mantenimiento y la revisión del código.
 
 * **Conclusión**
+
 Los resultados obtenidos revelan un proyecto compacto y bien estructurado. Las clases están cohesionadas, poco acopladas y con una complejidad interna baja. No se emplea herencia, lo que puede estar alineado con un diseño basado en componentes y composición.
 Además, la ausencia de atributos públicos y la distribución equilibrada de métodos indican un diseño orientado a objetos bien aplicado. No se detectan valores que puedan considerarse anómalos o preocupantes. En resumen, el proyecto muestra un perfil estructural sólido y fácil de mantener.
 
