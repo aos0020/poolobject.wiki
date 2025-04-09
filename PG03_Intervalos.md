@@ -14,7 +14,7 @@ NLM	Number of Local Methods	Métodos definidos solo dentro de la clase (no hered
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 |0.75-1.25 | 0-0     |  0-0 |   1-1,25   | 0-0  |  0-0     |   1-2.25       |
 | Mario Marcilla Moreno                 |  0.9375-5,75       |  0-0       |   0-0.25      |   1-2      |   0-0      |    0-0     |  1.75-9        |
-|                  |         |         |         |         |         |         |          |
+| Jose Carlos Chico Mena                 |  0-1.25       |  0-0       |   0-0      |  0.75-1       |  0-0       |  0-0       |  1-3.25        |
 |                  |         |         |         |         |         |         |          |
 
 NLPA	Local Public Attributes	Atributos locales que son públicos.  
@@ -31,7 +31,7 @@ WMC	Weighted Methods per Class	Suma de complejidades de métodos; mide complejid
 |------------------|---------|---------|---------|---------|---------|---------|----------|----------|
 |Ángel Ortiz de Lejarazu Sánchez                  |  0-0    |     1-2 | 1-2.5 |  0-0 | 0-0     | 1-2.75     |  1.75-2.5     | 1-4.8         |
 | Mario Marcilla Moreno                 |  0-0       |  1-6.75       | 1.75-15.125        | 0-0        |  0-0       |  1.75-12       |  2-18.75        | 2.625-15.25         |
-|                  |         |         |         |         |         |         |          |          |
+|Jose Carlos Chico Mena                  | 0-0        |   1-2.5      |   1-3.5      | 0-0        |  0-0       | 1-2.75        | 1-4.75         | 1-4.25         |
 |                  |         |         |         |         |         |         |          |          |
 
 ### Métricas de métodos
@@ -42,7 +42,7 @@ Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes 
 |------------------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 |  1-3        |
 | Mario Marcilla Moreno                 |  0-1        |
-|                  |          |
+| Jose Carlos Chico Mena                 |  1-2        |
 |                  |          |
 
 ### Métricas de Componente
@@ -51,7 +51,7 @@ Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes 
 |------------------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 | 5423.25-18407,5         |
 | Mario Marcilla Moreno                 |  13517.5-132352.5        |
-|                  |          |
+| Jose Carlos Chico Mena                 |  1509.5-4117        |
 |                  | 487.5 - 1615.5         |
 
 
