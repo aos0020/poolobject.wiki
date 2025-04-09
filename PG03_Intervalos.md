@@ -30,7 +30,7 @@ WMC	Weighted Methods per Class	Suma de complejidades de métodos; mide complejid
 | Nombre apellidos |   NLPA|   NLPM|   NM|   NOC|   NPA|    NPM|  RFC|  WMC|
 |------------------|---------|---------|---------|---------|---------|---------|----------|----------|
 |Ángel Ortiz de Lejarazu Sánchez                  |  0-0    |     1-2 | 1-2.5 |  0-0 | 0-0     | 1-2.75     |  1.75-2.5     | 1-4.8         |
-| Mario Marcilla Moreno                 |  0-0       |  1-6.75       | 1.75-15.125        | 0-0        |  0-0       |         |  1.75-12        | 2-18.75         |
+| Mario Marcilla Moreno                 |  0-0       |  1-6.75       | 1.75-15.125        | 0-0        |  0-0       |  1.75-12       |  2-18.75        | 2.625-15.25         |
 |                  |         |         |         |         |         |         |          |          |
 |                  |         |         |         |         |         |         |          |          |
 
