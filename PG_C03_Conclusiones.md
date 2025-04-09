@@ -54,13 +54,16 @@ A. ACOPLAMIENTO
   - CBO (Coupling Between Objects): 0.9375 - 5.75
   * Umbral aceptable < 5. Valores > 5 indican alto acoplamiento. Anómalo > 5.75- CBOI (Coupling Between Objects Inverso): 0 - 0
   * Las clases no son utilizadas por otras. Puede deberse a clases internas o no utilizadas.
+
 B. HERENCIA
   - DIT (Depth of Inheritance Tree): 0 - 0.25
   * Prácticamente sin herencia. Profundidad muy baja.- NOC (Number of Children): 0 - 0
   * Ninguna subclase detectada. Diseño basado en composición.
+
 C. COHESIÓN
   - LCOM5 (Lack of Cohesion in Methods): 1 - 2
   * Valores cercanos a 0 indican alta cohesión. Valores > 2 serían negativos. Rango aceptable.
+
 D. TAMAÑO Y VISIBILIDAD
   - NA / NLA / NPA / NLPA (Nº de atributos totales, locales, públicos): 0 - 0
   * No se detectan atributos públicos. Buen encapsulamiento.
@@ -69,6 +72,7 @@ D. TAMAÑO Y VISIBILIDAD
   - NLM (Métodos locales): 1.75 - 9
   - NPM / NLPM (Métodos públicos): 1.75 - 12 / 1 - 6.75
   * Rango razonable para diseño orientado a objetos.
+
 E. COMPLEJIDAD
   - RFC (Response for Class): 2 - 18.75
   * Indica cuántos métodos puede ejecutar una clase. Rango moderado. Anómalo si > 20.
