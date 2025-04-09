@@ -21,10 +21,10 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| José Carlos Chico Mena   | https://github.com/kiprenko/enotes                                        |              |
-| José Carlos Chico Mena   | https://github.com/Alvaro-Rubina/Notes-Manager                                        |              |
-| José Carlos Chico Mena   | https://github.com/Dinushawh/Password-and-Notes-Manager                                        |              |
-| José Carlos Chico Mena   | https://github.com/CabelloIsaac/4geeksNotesManager                                        |              |
+| José Carlos Chico Mena   | https://github.com/kiprenko/enotes                                        |    709          |
+| José Carlos Chico Mena   | https://github.com/Alvaro-Rubina/Notes-Manager                                        |    260          |
+| José Carlos Chico Mena   | https://github.com/Dinushawh/Password-and-Notes-Manager                                        |   5832           |
+| José Carlos Chico Mena   | https://github.com/CabelloIsaac/4geeksNotesManager                                        |     1429         |
 |------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |              |
 
