@@ -15,7 +15,7 @@ NLM	Number of Local Methods	Métodos definidos solo dentro de la clase (no hered
 | Ángel Ortiz de Lejarazu Sánchez                 |0.75-1.25 | 0-0     |  0-0 |   1-1,25   | 0-0  |  0-0     |   1-2.25       |
 | Mario Marcilla Moreno                 |  0.9375-5,75       |  0-0       |   0-0.25      |   1-2      |   0-0      |    0-0     |  1.75-9        |
 | Jose Carlos Chico Mena                 |  0-1.25       |  0-0       |   0-0      |  0.75-1       |  0-0       |  0-0       |  1-3.25        |
-|  Santiago Peris Bartual                |         |         |         |         |         |         |          |
+|  Santiago Peris Bartual                | 0.1875-4.0625        | 0-0        |0-0         |   1-2      |    0-0     |    0-0     |    2-8.1875      |
 
 NLPA	Local Public Attributes	Atributos locales que son públicos.  
 NLPM	Local Public Methods	Métodos públicos definidos en la clase.  
@@ -32,7 +32,7 @@ WMC	Weighted Methods per Class	Suma de complejidades de métodos; mide complejid
 |Ángel Ortiz de Lejarazu Sánchez                  |  0-0    |     1-2 | 1-2.5 |  0-0 | 0-0     | 1-2.75     |  1.75-2.5     | 1-4.8         |
 | Mario Marcilla Moreno                 |  0-0       |  1-6.75       | 1.75-15.125        | 0-0        |  0-0       |  1.75-12       |  2-18.75        | 2.625-15.25         |
 |Jose Carlos Chico Mena                  | 0-0        |   1-2.5      |   1-3.5      | 0-0        |  0-0       | 1-2.75        | 1-4.75         | 1-4.25         |
-| Santiago Peris Bartual                 |         |         |         |         |         |         |          |          |
+| Santiago Peris Bartual                 |  0-0       | 1.625-5.5        |  2-8.43       | 0-0        |    0-0     |   1.625-5.125      |    2-16.375      |   2.18-10       |
 
 ### Métricas de métodos
 Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes en el método.
