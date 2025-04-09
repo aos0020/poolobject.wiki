@@ -117,8 +117,28 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 4
+## 1. Métricas de clase
 
+**Acoplamiento**
+El valor de CBO oscila entre 0.1875 y 4.0625, lo cual indica un acoplamiento entre clases relativamente bajo. Este dato es positivo, ya que se mantiene por debajo del umbral crítico de 5, señalando un diseño modular y sin dependencias excesivas. En cuanto a CBOI, se mantiene en 0, lo que sugiere que estas clases no son utilizadas por otras. Esto puede deberse a que se trata de componentes internos o con un bajo grado de reutilización en el sistema.
 
+**Herencia**
+Los valores tanto de DIT como de NOC son cero en todos los casos. Esto revela la ausencia de herencia en el diseño, lo que indica que se ha optado por un modelo basado exclusivamente en la composición. No se observa estructura jerárquica entre las clases.
+
+**Cohesión**
+Los valores de LCOM5 se sitúan entre 1 y 2. Este intervalo es indicativo de una cohesión adecuada dentro de las clases. Se puede interpretar que los métodos comparten atributos comunes y que la lógica interna está correctamente unificada, lo cual es deseable para mantener la claridad y la mantenibilidad.
+
+**Tamaño y visibilidad**
+Respecto a los atributos (NA, NLA, NPA, NLPA), todos presentan valor 0, lo cual implica que las clases no tienen atributos públicos, reforzando un uso apropiado del principio de encapsulamiento.
+En cuanto a los métodos, se registran entre 2 y 8.43 por clase, lo que representa un tamaño controlado y coherente. Tanto los métodos locales como los públicos (NLM, NPM, NLPM) siguen esta misma tónica, sin sobresalir por exceso. No hay señales de clases demasiado grandes o con una carga funcional excesiva.
+
+**Complejidad**
+Los valores de RFC están entre 2 y 16.375, lo cual indica que la cantidad de métodos que pueden ser ejecutados en respuesta a un mensaje es razonable.
+Del mismo modo, WMC se mantiene en un rango bajo (2.18 a 10), lo cual implica que la complejidad total de las clases está bajo control. Ninguna clase parece sobresalir por contener demasiada lógica interna.
+
+## **2. Métricas de método**
+
+La complejidad ciclomática McCC va de 1 a 2. Estos valores se encuentran muy por debajo del umbral preocupante (10), lo que sugiere que los métodos son sencillos y directos. La legibilidad y la facilidad para realizar pruebas se ven favorecidas por esta simplicidad.
 
 
 ## Conclusión de general convergencia
