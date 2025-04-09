@@ -80,7 +80,7 @@ A. ACOPLAMIENTO
   - McCC (Complejidad ciclomática de McCabe): 0 - 1
   * Muy baja complejidad. Ideal < 10. Ningún valor anómalo.
 
-**3. MÉTRICAS DE COMPONENTE (TAMAÑO GLOBAL) **
+**3. MÉTRICAS DE COMPONENTE (TAMAÑO GLOBAL)**
 
   - TLOC (Total Lines of Code): 13,517.5 - 132,352.5
   * Tres proyectos bajo 50k LOC. Uno supera 100k (mekhq). Anómalo si > 100,000 líneas.
