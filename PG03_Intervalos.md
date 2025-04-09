@@ -13,7 +13,7 @@ NLM	Number of Local Methods	Métodos definidos solo dentro de la clase (no hered
 | Nombre apellidos |   CBO|   CBOI|   DIT|   LCOM5|   NA|    NLA|  NLM|
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 |0.75-1.25 | 0-0     |  0-0 |   1-1,25   | 0-0  |  0-0     |   1-2.25       |
-|                  |         |         |         |         |         |         |          |
+| Mario Marcilla Moreno                 |  0       |  0       |   0      |   1      |   0      |    0     |  1        |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 
