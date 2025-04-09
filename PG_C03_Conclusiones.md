@@ -117,7 +117,7 @@ Analizar los valores de las medidas (umbrales y anómalos)  desglosando por auto
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 4
-## 1. Métricas de clase
+* **1. Métricas de clase**
 
 **Acoplamiento**
 El valor de CBO oscila entre 0.1875 y 4.0625, lo cual indica un acoplamiento entre clases relativamente bajo. Este dato es positivo, ya que se mantiene por debajo del umbral crítico de 5, señalando un diseño modular y sin dependencias excesivas. En cuanto a CBOI, se mantiene en 0, lo que sugiere que estas clases no son utilizadas por otras. Esto puede deberse a que se trata de componentes internos o con un bajo grado de reutilización en el sistema.
@@ -136,9 +136,16 @@ En cuanto a los métodos, se registran entre 2 y 8.43 por clase, lo que represen
 Los valores de RFC están entre 2 y 16.375, lo cual indica que la cantidad de métodos que pueden ser ejecutados en respuesta a un mensaje es razonable.
 Del mismo modo, WMC se mantiene en un rango bajo (2.18 a 10), lo cual implica que la complejidad total de las clases está bajo control. Ninguna clase parece sobresalir por contener demasiada lógica interna.
 
-## **2. Métricas de método**
+* **2. Métricas de método**
 
 La complejidad ciclomática McCC va de 1 a 2. Estos valores se encuentran muy por debajo del umbral preocupante (10), lo que sugiere que los métodos son sencillos y directos. La legibilidad y la facilidad para realizar pruebas se ven favorecidas por esta simplicidad.
+
+* **3. Métricas del sistema**
+El proyecto tiene un tamaño reducido, con líneas de código totales (TLOC) que oscilan entre 487.5 y 1615.5. Esto sitúa al sistema en una escala muy contenida, sobre todo si se compara con otros proyectos que superan las 50,000 líneas. Esta dimensión facilita el mantenimiento y la revisión del código.
+
+* **Conclusión**
+Los resultados obtenidos revelan un proyecto compacto y bien estructurado. Las clases están cohesionadas, poco acopladas y con una complejidad interna baja. No se emplea herencia, lo que puede estar alineado con un diseño basado en componentes y composición.
+Además, la ausencia de atributos públicos y la distribución equilibrada de métodos indican un diseño orientado a objetos bien aplicado. No se detectan valores que puedan considerarse anómalos o preocupantes. En resumen, el proyecto muestra un perfil estructural sólido y fácil de mantener.
 
 
 ## Conclusión de general convergencia
