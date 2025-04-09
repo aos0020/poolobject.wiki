@@ -4,12 +4,11 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/source-Wizard/ID-SmartTracker              |
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/amro2409/facerecognizeapp                                        |              |
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/aserbao/AndroidCamera                                        |              |
-| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/fnofi/Emotion-recognition                                        |              |
-|------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/source-Wizard/ID-SmartTracker              |3482
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/amro2409/facerecognizeapp                                        |7291              |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/aserbao/AndroidCamera                                        | 30951             |
+| Ángel Ortiz de Lejarazu Sánchez   | https://github.com/fnofi/Emotion-recognition                                        | 4946             |
+|                  | Suma total de TLLOC                                  |   46670           |
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
