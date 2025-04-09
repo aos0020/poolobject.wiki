@@ -55,5 +55,3 @@ Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes 
 | Santiago Peris Bartual                 | 487.5 - 1615.5         |
 
 
-*Foro : Sugiero que para estimar la característica de tamaño utilicemos TLOC (Total Lines of Code) en lugar de TLLOC (Total Logical Lines of Code) 
-
