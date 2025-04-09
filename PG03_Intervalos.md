@@ -50,7 +50,7 @@ Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes 
 | Nombre apellidos |   TLOC  |
 |------------------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 | 5423.25-18407,5         |
-|                  |          |
+| Mario Marcilla Moreno                 |  13517.5-132352.5        |
 |                  |          |
 |                  | 487.5 - 1615.5         |
 
