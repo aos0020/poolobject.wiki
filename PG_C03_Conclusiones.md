@@ -112,7 +112,29 @@ E. COMPLEJIDAD
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3
-Analizar los valores de las medidas (umbrales y anómalos)  desglosando por autor/tipo de entidad y por tipo de característica de la entidad de código (tamaño complejidad, herencia...) 
+# Mantenibilidad general
+Los proyectos muestran valores bajos en CBO 0-2 (acoplamiento entre objetos) excepto (Q3) enotes (4) y DIT (profundidad de herencia) 0-1, lo que sugiere diseños modulares y jerarquías de clase simples. Sin embargo, algunos proyectos (como Password-and-Notes-Manager) presentan TLOC algo elevados (7828 líneas) aunque no es un proyecto grande, que indican posibles riesgos de mantenibilidad si no se modularizan adecuadamente. Tambien enotes presenta cierto acoplamiento.
+# Cohesión y complejidad
+Los valores LCOM5 (falta de cohesión) cercanos a 0 o 1 en la mayoría de casos reflejan métodos bien agrupados por responsabilidades. Los McCC (complejidad ciclomática) bajos (1-2) confirman una lógica de código simple y testeable.
+# Riesgos destacados
+1. enotes (Q3) muestra CBO=4 y RFC=7, señalando un mayor acoplamiento entre clases y métodos más propensos a errores.
+2. Notes-Manager (Q3) tiene NLM=5 y NLPM=5, sugiriendo una posible sobrecarga de métodos por clase.
+3. Complejidad ciclomática: Valores bajos de McCC (1-2) son positivos, pero el incremento en WMC (ej: 9 en enotes) alerta sobre métodos sobredimensionados, tambien podría dificultar pruebas unitarias.
+
+# Resumiendo:
+Los proyectos analizados cumplen con estándares básicos de calidad, pero requieren atencion en:
+- Modularización de código en proyectos algo mas grandes 'Password-and-Notes-Manager'
+- Control de acoplamiento en 'enotes'
+- Gestión de complejidad en '4geeksNotesManager'.
+  
+Tabla resumen:
+
+| **Proyecto**              | **Riesgo principal**                     | **Impacto**                                  |
+|---------------------------|------------------------------------------|---------------------------------------------|
+| 'enotes'                  | Alto **RFC** (7 en Q3) y **WMC** (9)    | Mayor probabilidad de errores en ejecución  |
+|'Notes-Manager'          | **NLM=5** y **NLPM=5** en Q3            | Sobrecarga de métodos por clase             |
+|'4geeksNotesManager'     | **McCC=2** en Q3                        | Complejidad ciclomática creciente           |
+|'Password-and-Notes-Manager' | **TLOC=7828** (sin modularización)    | Dificultad para escalar y depurar           |
 
 
 
