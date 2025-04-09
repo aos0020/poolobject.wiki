@@ -13,7 +13,7 @@ NLM	Number of Local Methods	Métodos definidos solo dentro de la clase (no hered
 | Nombre apellidos |   CBO|   CBOI|   DIT|   LCOM5|   NA|    NLA|  NLM|
 |------------------|---------|---------|---------|---------|---------|---------|----------|
 | Ángel Ortiz de Lejarazu Sánchez                 |0.75-1.25 | 0-0     |  0-0 |   1-1,25   | 0-0  |  0-0     |   1-2.25       |
-| Mario Marcilla Moreno                 |  0       |  0       |   0      |   1      |   0      |    0     |  1        |
+| Mario Marcilla Moreno                 |  0.9375-5,75       |  0-0       |   0-0.25      |   1-2      |   0-0      |    0-0     |  1.75-9        |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 
@@ -30,7 +30,7 @@ WMC	Weighted Methods per Class	Suma de complejidades de métodos; mide complejid
 | Nombre apellidos |   NLPA|   NLPM|   NM|   NOC|   NPA|    NPM|  RFC|  WMC|
 |------------------|---------|---------|---------|---------|---------|---------|----------|----------|
 |Ángel Ortiz de Lejarazu Sánchez                  |  0-0    |     1-2 | 1-2.5 |  0-0 | 0-0     | 1-2.75     |  1.75-2.5     | 1-4.8         |
-|                  |         |         |         |         |         |         |          |          |
+| Mario Marcilla Moreno                 |  0-0       |  1-6.75       | 1.75-15.125        | 0-0        |  0-0       |         |  1.75-12        | 2-18.75         |
 |                  |         |         |         |         |         |         |          |          |
 |                  |         |         |         |         |         |         |          |          |
 
