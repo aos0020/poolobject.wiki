@@ -2,6 +2,13 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de clases
+CBO	Coupling Between Objects	Grado de acoplamiento con otras clases.  
+CBOI	Coupling Between Objects (Inv.)	Acoplamiento inverso (otras clases que dependen de esta).  
+DIT	Depth of Inheritance Tree	Profundidad en la jerarquía de herencia.  
+LCOM5	Lack of Cohesion in Methods	Falta de cohesión entre métodos (valores altos son negativos).  
+NA	Number of Attributes	Total de atributos.  
+NLA	Number of Local Attributes	Atributos definidos en la clase.  
+NLM	Number of Local Methods	Métodos definidos solo dentro de la clase (no heredados).  
 
 | Nombre apellidos |   CBO|   CBOI|   DIT|   LCOM5|   NA|    NLA|  NLM|
 |------------------|---------|---------|---------|---------|---------|---------|----------|
@@ -9,6 +16,16 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
 |                  |         |         |         |         |         |         |          |
+
+NLPA	Local Public Attributes	Atributos locales que son públicos.  
+NLPM	Local Public Methods	Métodos públicos definidos en la clase.  
+NM	Number of Methods	Número total de métodos definidos.  
+NOC	Number of Children	Cuántas subclases heredan de una clase.  
+NPA	Number of Public Attributes	Atributos públicos (en general no recomendados).  
+NPM	Number of Public Methods	Número de métodos públicos.  
+RFC	Response for Class	Potencial número de métodos invocables por objetos de esa clase.  
+WMC	Weighted Methods per Class	Suma de complejidades de métodos; mide complejidad de la clase.  
+
 
 | Nombre apellidos |   NLPA|   NLPM|   NM|   NOC|   NPA|    NPM|  RFC|  WMC|
 |------------------|---------|---------|---------|---------|---------|---------|----------|----------|
@@ -18,6 +35,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                  |         |         |         |         |         |         |          |          |
 
 ### Métricas de métodos
+Método	McCC	McCabe’s Cyclomatic Complexity	Número de caminos independientes en el método.
+
 
 | Nombre apellidos |   McCC   | 
 |------------------|----------|
