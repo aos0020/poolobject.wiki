@@ -30,12 +30,12 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Santiago Peris Bartual | https://github.com/zeevolution/hotel-reservation                                  |              |
-| Santiago Peris Bartual | https://github.com/mjstewart/hotel-reservation-springmvc                                   |              |
-| Santiago Peris Bartual | https://github.com/AbdelrahmanBayoumi/HotelFX                                     |              |
-| Santiago Peris Bartual | https://github.com/Amine-Smahi/Material-Hotel-Management-System                                 |              |
+| Santiago Peris Bartual | https://github.com/zeevolution/hotel-reservation                                  |      636        |
+| Santiago Peris Bartual | https://github.com/mjstewart/hotel-reservation-springmvc                                   |     941         |
+| Santiago Peris Bartual | https://github.com/AbdelrahmanBayoumi/HotelFX                                     |       3639       |
+| Santiago Peris Bartual | https://github.com/Amine-Smahi/Material-Hotel-Management-System                                 |          42    |
 |------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+|                  | Suma total de TLLOC                                  |   5258           |
 
 
 
