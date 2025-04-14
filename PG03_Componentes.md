@@ -34,7 +34,6 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Santiago Peris Bartual | https://github.com/mjstewart/hotel-reservation-springmvc                                   |     941         |
 | Santiago Peris Bartual | https://github.com/AbdelrahmanBayoumi/HotelFX                                     |       3639       |
 | Santiago Peris Bartual | https://github.com/Amine-Smahi/Material-Hotel-Management-System                                 |          42    |
-|------------------|------------------------------------------------------|--------------|
 |                  | Suma total de TLLOC                                  |   5258           |
 
 
