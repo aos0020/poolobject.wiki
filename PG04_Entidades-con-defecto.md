@@ -26,12 +26,12 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| ExcessiveParameterList           |    Método       |   [581-595](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)         |  NP        |       PDM                  |                    | TooManyFields
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| ExcessiveParameterList           |    Método       |   [581-595](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)         |  NP        |       PDM                  |                    | 
+|TooManyFields            |    Método       |  [4004-4763](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)              |    NOA      |                         |                    |
+| CyclomaticComplexity           |           | [418-480](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)            |   VG       |                         |                    |
+|  LongVariable          |  Variable         |   [369](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)          |          |                         |                    |
+| NPathComplexity           |   Método        |   [482-498](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)  |   NPath       |                         |                    |
+|  ExcessiveParameterList                     |    Método              |     [907-926](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)          |          |                         |                    |
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
