@@ -50,14 +50,12 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+|    Internal Duplication        |  Metodo         |  [7677](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/CreatePullRequestResponse.java)|          |      Incode                   |                    |
+|    Internal Duplication        | Metodo                   |  [4957](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java)|          |      Incode                   |                    |
+|    Internal Duplication        | Metodo                   |  [817](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java)|          |      Incode                   |                    |
+|    Internal Duplication        | Metodo                   |  [8368](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)|          |      Incode                   |                    |
+|    Internal Duplication        |  Metodo                  |  [6673](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)|          |      Incode                   |                    |
 |            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-
-
 
 **Defectos dentro de clases -  Lógica condicional**
 
@@ -111,12 +109,12 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
+|  CouplingBetweenObjects          |           |   [2](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CreatePullRequestResponse.java)            |          |                         |                    |
+|   LawOfDemeter         |           |  [1414](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)            |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|  |           |             |          |                         |                    |
 
 
 **Defectos entre clases- Biblioteca de clases**
