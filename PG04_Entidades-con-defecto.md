@@ -26,12 +26,12 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-| ExcessiveParameterList           |    Método       |   [581-595](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)         |  NP        |       PDM                  |                    | 
-|TooManyFields            |    Método       |  [4004-4763](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)              |    NOA      |                         |                    |
-| CyclomaticComplexity           |           | [418-480](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)            |   VG       |                         |                    |
-|  LongVariable          |  Variable         |   [369](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)          |          |                         |                    |
-| NPathComplexity           |   Método        |   [482-498](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)  |   NPath       |                         |                    |
-|  ExcessiveParameterList                     |    Método              |     [907-926](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)          |          |                         |                    |
+| ExcessiveParameterList           |    Método       |  com.bytelegend.app.jsonmodel.generated.event.CheckRunGitHubEvent.java  |   [581-595](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)              | NP        |   PDM                                   | 
+|TooManyFields            |    Método       | com.bytelegend.app.jsonmodel.generated.event.CheckRunGitHubEvent        |  [4004-4763](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)         |    NOA                           |                    |
+| CyclomaticComplexity           |           |        | [418-480](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)       |     VG                           |                    |
+|  LongVariable          |  Variable         |         |  [369](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)            |                         |                    |
+| NPathComplexity           |   Método        |     |[482-498](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)   |    NPath                            |                    |
+|  ExcessiveParameterList                     |    Método              |             | [907-926](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)           |                         |                    |
 
 **Defectos dentro de clases- Complejidad innecesaria**
 
@@ -50,21 +50,21 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|    Internal Duplication        |  Metodo         |  [7677](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/CreatePullRequestResponse.java)|          |      Incode                   |                    |
-|    Internal Duplication        | Metodo                   |  [4957](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java)|          |      Incode                   |                    |
-|    Internal Duplication        | Metodo                   |  [817](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java)|          |      Incode                   |                    |
-|    Internal Duplication        | Metodo                   |  [8368](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)|          |      Incode                   |                    |
-|    Internal Duplication        |  Metodo                  |  [6673](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)|          |      Incode                   |                    |
+|    Internal Duplication        |  Metodo         |  |  [7677](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/CreatePullRequestResponse.java)        |      | Incode                                      |
+|    Internal Duplication        | Metodo                   |  | [4957](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java)         |      | Incode                                      |
+|    Internal Duplication        | Metodo                   |  |  [817](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java)        |      | Incode                                      |
+|    Internal Duplication        | Metodo                   |  |[8368](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)          |      | Incode                                      |
+|    Internal Duplication        |  Metodo                  |  | [6673](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)         |      | Incode                                      |
 |            |           |             |          |                         |                    |
 
 **Defectos dentro de clases -  Lógica condicional**
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|    SimplifyBooleanExpressions        |           |  [337](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)   |          |                         |                    |
-| SimplifyBooleanExpressions                    |           | [1025](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)             |          |                         |                    |
-| SimplifyBooleanExpressions                   |           | [1275](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)             |          |                         |                    |
-| SimplifyBooleanExpressions                   |           | [1595](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)             |          |                         |                    |
+|    SimplifyBooleanExpressions        |           |     |[337](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)          |                         |                    |
+| SimplifyBooleanExpressions                    |           |             | [1025](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)          |                         |                    |
+| SimplifyBooleanExpressions                   |           |            |  [1275](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)          |                         |                    |
+| SimplifyBooleanExpressions                   |           |             | [1595](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
@@ -73,9 +73,9 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|  Data Clumps          |     Método      |  [1675](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/GetPullRequestResponse.java)            |          |                         |                    |
-|  Data Clumps          |     Método      |  [5051](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/GetPullRequestResponse.java)            |          |                         |                    |
-|  Data Clumps          |     Método      |  [433](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/GetReleaseAssetResponse.java)            |          |                         |                    |
+|  Data Clumps          |     Método      |            | [1675](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/GetPullRequestResponse.java)           |                         |                    |
+|  Data Clumps          |     Método      |             | [5051](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/GetPullRequestResponse.java)          |                         |                    |
+|  Data Clumps          |     Método      |              | [433](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/GetReleaseAssetResponse.java)         |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -85,11 +85,11 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|   LawOfDemeter         |           |  [204](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)            |          |                         |                    |
-|   LawOfDemeter         |           |  [1214](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)            |          |                         |                    |
-|   LawOfDemeter         |           |  [1654](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)            |          |                         |                    |
-| Sibling Duplication           |           | [125](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowJobGitHubEvent.java)             |          |                         |    InCode                |
-| Sibling Duplication           |           | [1654](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)             |          |                         |      Incode              |
+|   LawOfDemeter         |           |             | [204](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)          |                         |                    |
+|   LawOfDemeter         |           |             | [1214](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)           |                         |                    |
+|   LawOfDemeter         |           |             | [1654](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java)          |                         |                    |
+| Sibling Duplication           |           |             | [125](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowJobGitHubEvent.java)          |                         |    InCode                |
+| Sibling Duplication           |           |              | [1654](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)         |                         |      Incode              |
 |            |           |             |          |                         |                    |
 
 
