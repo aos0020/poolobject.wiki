@@ -13,14 +13,15 @@ C6: Otras consultas aplicadas para la detección.
 
 | C1  | C2  | C3  | C4  | C5  | C6  |
 | --- | --- | --- | --- | --- | --- |
-| Many classes | Package | com.bytelegend.app.jsonmodel.generated.response|[1-1654](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/CreateReleaseResponse.java)| NOC/NOP,NOM/NOC | Incode |
-| Many classes | Package | com.bytelegend.app.jsonmodel.generated.event | [1-6334](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)| NOC/NOP,NOM/NOC | Incode |
-| Many classes | Package | com.bytelegend.app.jsonmodel.generated.query |[1-1012](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/query/ApiGithubComUser.java)| NOC/NOP,NOM/NOC | Incode |
-| Many classes | Package | com.bytelegend.app.jsonmodel.generated.release |[1-1654](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/CreateReleaseResponse.java)| NOC/NOP,NOM/NOC | Incode |
-| Many classes(Alert) | Package | com.bytelegend.github.utils.generated |[1-604](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/utils/src/main/java/com/bytelegend/github/utils/generated/TiledTileset.java)| NOC/NOP,NOM/NOC | Incode |
+| Many classes | Package | com.bytelegend.app.jsonmodel.generated.response|[1-1654](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/CreateReleaseResponse.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
+| Many classes | Package | com.bytelegend.app.jsonmodel.generated.event | [1-6334](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
+| Many classes | Package | com.bytelegend.app.jsonmodel.generated.query |[1-1012](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/query/ApiGithubComUser.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
+| Many classes | Package | com.bytelegend.app.jsonmodel.generated.release |[1-1654](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/CreateReleaseResponse.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
+| Many classes(Alert) | Package | com.bytelegend.github.utils.generated |[1-604](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/utils/src/main/java/com/bytelegend/github/utils/generated/TiledTileset.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
 
+Aclaraciones(...mejor en conclusiones):
 NOP(metrica Incode)=Numero de paquetes en el proyecto = 9  
-NOC(metrica Incode)=Numero de clases totales en el proyecto(No confundir con Number of Children) =  295 
+NOC(metrica Incode)=Numero de clases totales en el proyecto =  295 
 NOM(metrica Incode)=Numero total de metodos en el proyecto = 8543
 NOC/NOP = 32,77
 NOM/NOC = 28,95
