@@ -34,6 +34,9 @@ No. Algunos defectos requieren un análisis más semántico o contextual.
 - Sus tipos de defectos es más básico y no cubre muchos de los code smells definidos por Fowler.
 - Puede generar muchos falsos positivos si no se ajusta la configuración de reglas.
 
+![image](https://github.com/user-attachments/assets/585fcd8e-08fc-4757-9462-6c767cfd8e56)
+
+
 Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigue haciendo falta las revisiones humanas, para revisar por ejemplo patrones de diseño mal aplicados, demasiada complejidad que no pueda detectar la herramienta.
 
 
