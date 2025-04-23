@@ -110,14 +110,16 @@ NOM/NOC = 28,95
 
 **Defectos entre clases – Responsabilidad**
 
-|     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
-|------------|-----------|-------------|----------|-------------------------|--------------------|
-|  CouplingBetweenObjects          |           |   [2](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)            |          |  PDM                        |                    |
-|  NPathComplexity          |           |   [140](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java)            |   Npath       |   PDM                       |                    |
-|  CyclomaticComplexity|           |   [554](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/StarGitHubEvent.java)            |   VG       |   PDM                       |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+| C1 | C2 | C3 | C4 | C5 | C6 |  
+|------------|-----------|-------------|----------|-------------------------|--------------------|  
+| CouplingBetweenObjects|Class|PullRequestGitHubEvent.java| [2](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L2) |CBO | PDM | 
+|CouplingBetweenObjects|Class |PullRequestWithCommentsResponse.java |[2](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/query/PullRequestWithCommentsResponse.java#L2) | CBO | PDM| 
+|CouplingBetweenObjects|Class |CreatePullRequestResponse.java |[2](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/CreatePullRequestResponse.java#L2) | CBO | PDM| 
+|CouplingBetweenObjects|Class |GetPullRequestResponse.java |[2](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/GetPullRequestResponse.java#L2) | CBO | PDM| 
+| NPathComplexity | | [140](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java) | Npath | PDM |  
+| CyclomaticComplexity|Method| hasCode()|[554](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/StarGitHubEvent.java#L554) | VG-CYCLO | PDM | 
+| | | | | | | 
+
 
 
 **Defectos entre clases- Adecuación al cambio**
