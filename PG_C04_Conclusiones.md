@@ -3,6 +3,8 @@
 ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
 detección puede identificar falsos positivos en las entidades de código?
 
+La identificación de defectos mediante reglas de detección no es completamente objetiva. Aunque las reglas se basan en patrones bien definidos, pueden generar falsos positivos si no se consideran aspectos contextuales del código. Por ejemplo, una clase detectada como “God Class” puede haber sido diseñada así por motivos arquitectónicos justificados. Por tanto, es necesario interpretar los resultados en el contexto del diseño del software y no asumir automáticamente que todo defecto detectado es relevante.
+
 ¿Ayudan las métricas a localizar defectos de código?
 
 ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
