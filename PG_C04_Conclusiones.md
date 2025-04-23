@@ -1,51 +1,38 @@
-##  Preguntas de reflexión para las conclusiones 
+## Preguntas de reflexión
 
-¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
-detección puede identificar falsos positivos en las entidades de código?
+### ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir, ¿la regla de detección puede identificar falsos positivos en las entidades de código?
 
 La identificación de defectos mediante reglas de detección no es completamente objetiva. Aunque las reglas se basan en patrones bien definidos, pueden generar falsos positivos si no se consideran aspectos contextuales del código. Por ejemplo, una clase detectada como “God Class” puede haber sido diseñada así por motivos arquitectónicos justificados. Por tanto, es necesario interpretar los resultados en el contexto del diseño del software y no asumir automáticamente que todo defecto detectado es relevante.
 
-¿Ayudan las métricas a localizar defectos de código?
+### ¿Ayudan las métricas a localizar defectos de código?
 
 Sí, las métricas son una herramienta muy útil para identificar posibles defectos, ya que permiten observar desviaciones en la complejidad, cohesión o acoplamiento de las entidades del código. Por ejemplo, un valor elevado de WMC (Weighted Methods per Class) puede indicar una clase con demasiada lógica, lo que sugiere un posible “Long Class” o “God Class”.
 
-¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
-de los obtenidos después de realizar la práctica.
+### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
 No. Algunos defectos requieren un análisis más semántico o contextual.
 
-Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad
-relaciona con la detección de defectos de código?
+### Respecto a la herramienta InCode, ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
-Fortalezas:
+**Fortalezas:**
+- Gracias a su detección de defectos permite una detección más alineada con los principios de diseño OO.
+- Ofrece visualizaciones claras y detalladas de cada entidad de código con defectos.
 
-Gracias a su detección de defectos permite una detección más alineada con los principios de diseño OO.
+**Debilidades:**
+- No tiene soporte continuo para proyectos grandes o modernos si no se actualiza manualmente.
+- La usabilidad es limitada y puede requerir ajustes técnicos o instalación compleja.
 
-Ofrece visualizaciones claras y detalladas de cada entidad de código con defectos.
+### Respecto a la herramienta PMD, ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
-Debilidades:
+**Fortalezas:**
+- Fácil de integrar como plugin en Eclipse y otras herramientas.
+- Proporciona una detección rápida de errores comunes y violaciones de estilo.
 
-No tiene soporte continuo para proyectos grandes o modernos si no se actualiza manualmente.
+**Debilidades:**
+- Sus tipos de defectos es más básico y no cubre muchos de los code smells definidos por Fowler.
+- Puede generar muchos falsos positivos si no se ajusta la configuración de reglas.
 
-La usabilidad es limitada y puede requerir ajustes técnicos o instalación compleja.
-
-Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
-con la detección de defectos de código?
-
-Fortalezas:
-
-Fácil de integrar como plugin en Eclipse y otras herramientas.
-
-Proporciona una detección rápida de errores comunes y violaciones de estilo.
-
-Debilidades:
-
-Sus tipos de defectos es más básico y no cubre muchos de los code smells definidos por Fowler.
-
-Puede generar muchos falsos positivos si no se ajusta la configuración de reglas.
-
-
-Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigue haciendo falta la las revisiones humanas, para revistar por ejemplo patrones de diseño mal aplicados, demasiada complejidad que no pueda detectar la herramienta.
+Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigue haciendo falta las revisiones humanas, para revisar por ejemplo patrones de diseño mal aplicados, demasiada complejidad que no pueda detectar la herramienta.
 
 
 
