@@ -12,23 +12,43 @@ Sí, las métricas son una herramienta muy útil para identificar posibles defec
 ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
 de los obtenidos después de realizar la práctica.
 
+No. Algunos defectos requieren un análisis más semántico o contextual.
+
 Respecto a la herramienta InCode ¿qué fortalezas y debilidades idénticas en su funcionalidad
 relaciona con la detección de defectos de código?
+
+Fortalezas:
+
+Gracias a su detección de defectos permite una detección más alineada con los principios de diseño OO.
+
+Ofrece visualizaciones claras y detalladas de cada entidad de código con defectos.
+
+Debilidades:
+
+No tiene soporte continuo para proyectos grandes o modernos si no se actualiza manualmente.
+
+La usabilidad es limitada y puede requerir ajustes técnicos o instalación compleja.
 
 Respecto a la herramienta PMD ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona
 con la detección de defectos de código?
 
+Fortalezas:
 
-Las herramientas automáticas como PMD e InCode son muy útiles para la detección rápida de defectos estructurales y de estilo, como:  
-- Duplicación de código (con InCode y CPD)  
-- Complejidad excesiva (Cyclomatic / NPath)  
-- Clases grandes o con demasiadas responsabilidades
-Sin embargo hay que aplicar demasiados filtros, detectan "demasiados" defectos , que por ejemplo PMD los marca como verde, que realmente se pueden omitir.
+Fácil de integrar como plugin en Eclipse y otras herramientas.
+
+Proporciona una detección rápida de errores comunes y violaciones de estilo.
+
+Debilidades:
+
+Sus tipos de defectos es más básico y no cubre muchos de los code smells definidos por Fowler.
+
+Puede generar muchos falsos positivos si no se ajusta la configuración de reglas.
+
 
 Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigue haciendo falta la las revisiones humanas, para revistar por ejemplo patrones de diseño mal aplicados, demasiada complejidad que no pueda detectar la herramienta.
 
 
 
-## Conclusión de general
+## Conclusión general
 
-Analizar los datos en común 
+Tras analizar el repositorio ByteLegend con las herramientas InCode y PMD, y aplicar métricas orientadas a objetos, se ha comprobado que la detección de defectos de diseño es un proceso semi-automático que requiere validación humana. Las herramientas son complementarias: PMD permite un análisis superficial rápido, mientras que InCode facilita la detección de defectos más profundos y estructurales. Sin embargo, la detección objetiva depende de la interpretación del desarrollador y del contexto de uso del proyecto. Las métricas han resultado útiles como punto de partida para localizar áreas problemáticas, pero no son suficientes por sí solas. La combinación de herramientas, métricas y análisis manual permite una evaluación más completa del atributo de facilidad de mantenimiento del software.
