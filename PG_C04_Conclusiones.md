@@ -22,7 +22,10 @@ No. Algunos defectos requieren un análisis más semántico o contextual.
 - No tiene soporte continuo para proyectos grandes o modernos si no se actualiza manualmente.
 - La usabilidad es limitada y puede requerir ajustes técnicos o instalación compleja.
 
+Este es el resultado que hemos obtenido:
+
 ![image](https://github.com/user-attachments/assets/37107219-0410-40b3-8bc0-c0616720926d)
+
 
 ### Respecto a la herramienta PMD, ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
@@ -43,8 +46,21 @@ Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigu
 
 ## Conclusión
 
+## Conclusión
+
 Tras analizar el repositorio ByteLegend con las herramientas InCode y PMD, y aplicar métricas orientadas a objetos, se ha comprobado que la detección de defectos de diseño es un proceso semi-automático que requiere validación humana. Las herramientas son complementarias: PMD permite un análisis superficial rápido, mientras que InCode facilita la detección de defectos más profundos y estructurales. 
 
 Sin embargo, la detección objetiva depende de la interpretación del desarrollador y del contexto de uso del proyecto. Las métricas han resultado útiles como punto de partida para localizar áreas problemáticas, pero no son suficientes por sí solas. 
 
 La combinación de herramientas, métricas y análisis manual permite una evaluación más completa del atributo de facilidad de mantenimiento del software.
+
+InCode proporciona una interpretación global del sistema que refuerza estas observaciones. Detecta jerarquías de clases poco profundas, con predominio de clases independientes y relaciones de herencia escasas. Las clases suelen ser bastante grandes, organizadas en paquetes muy densos (muchas clases por paquete). Los métodos, aunque son relativamente cortos, contienen una lógica compleja con muchas ramificaciones condicionales. Además, muestran una alta intensidad de acoplamiento (muchas llamadas a métodos), aunque con baja dispersión (llamadas a pocos tipos de clases).
+
+A nivel cuantitativo, se ha obtenido:
+- **NOP (Número de paquetes)**: 9  
+- **NOC (Número de clases)**: 295  
+- **NOM (Número de métodos)**: 8543  
+- **NOC/NOP** = 32,77 (promedio de clases por paquete)  
+- **NOM/NOC** = 28,95 (promedio de métodos por clase)  
+
+Estos valores refuerzan la idea de una organización densa y compleja que puede dificultar el mantenimiento si no se gestiona adecuadamente.
