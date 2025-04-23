@@ -10,7 +10,7 @@ Sí, las métricas son una herramienta muy útil para identificar posibles defec
 
 ### ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo de los obtenidos después de realizar la práctica.
 
-No. Algunos defectos requieren un análisis más semántico o contextual.
+No. Algunos defectos requieren un análisis más semántico o contextual. En este enlace [ByteLegend](https://github.com/ByteLegend/ByteLegend/blob/master/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java#L844) podemos observar la clase CheckRun con el defecto 'Too Many Fields', aportado en la captura de pantalla del reporte de PMD que filtramos en Excel.
 
 ### Respecto a la herramienta InCode, ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
