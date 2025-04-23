@@ -44,12 +44,20 @@ NOM/NOC = 28,95
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|CyclomaticComplexity|Class|CheckRunGitHubEvent.java     |[4451-5925](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java#L4451)           |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repository(CommitStatusGitHubEvent.java) |[2671-4145](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java#L2671)       |CYCLO|PDM|
+|CyclomaticComplexity|Class|PullRequest(PullRequestGitHubEvent.java) |[3726-4789](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L3726)        |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repo(PullRequestGitHubEvent.java)  |[4790-6499](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L4790)        |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repository(PullRequestGitHubEvent.java)|[8205-9738](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L8205)        |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repository(StarGitHubEvent.java)       |[669-2143](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/StarGitHubEvent.java#L669)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repository(WorkflowJobGitHubEvent.java)|[1001-2475](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowJobGitHubEvent.java#L1001)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|HeadRepository(WorkflowRunGitHubEvent.java)|[664-1619](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java#L664)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repository(WorkflowRunGitHubEvent.java)           |[3282-4803](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java#L3282)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repository2(WorkflowRunGitHubEvent.java)           |[4804-5765](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/WorkflowRunGitHubEvent.java#L3282)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|CreatePullRequestResponse(CreatePullRequestResponse.java)|[68-1065](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/CreatePullRequestResponse.java#L68)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|Repo2(CreatePullRequestResponse.java)           |[7507-9095](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/CreatePullRequestResponse.java#L7507)     |CYCLO|PDM|
+|CyclomaticComplexity|Class|GetPullRequestResponse(GetPullRequestResponse.java)           |[68-1065](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/GetPullRequestResponse.java#L68)          |CYCLO|PDM|
+|CyclomaticComplexity|Class|WhoAmIResponse(WhoAmIResponse.java)           |[57-868](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/response/WhoAmIResponse.java#L57)          |CYCLO|PDM|
 
 
 
