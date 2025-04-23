@@ -19,7 +19,7 @@ C6: Otras consultas aplicadas para la detección.
 | Many classes | Package | com.bytelegend.app.jsonmodel.generated.release |[1-1654](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/release/CreateReleaseResponse.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
 | Many classes(Alert) | Package | com.bytelegend.github.utils.generated |[1-604](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/utils/src/main/java/com/bytelegend/github/utils/generated/TiledTileset.java)| NOCP,NOC/NOP,NOM/NOC | Incode |
 
-NOCP = Numero de clases en el paquete
+NOCP = Numero de clases en el paquete <br>
 NOP(metrica Incode)=Numero de paquetes en el proyecto = 9  <br>
 NOC(metrica Incode)=Numero de clases totales en el proyecto =  295 <br>
 NOM(metrica Incode)=Numero total de metodos en el proyecto = 8543<br>
