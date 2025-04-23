@@ -22,6 +22,8 @@ No. Algunos defectos requieren un análisis más semántico o contextual.
 - No tiene soporte continuo para proyectos grandes o modernos si no se actualiza manualmente.
 - La usabilidad es limitada y puede requerir ajustes técnicos o instalación compleja.
 
+![image](https://github.com/user-attachments/assets/37107219-0410-40b3-8bc0-c0616720926d)
+
 ### Respecto a la herramienta PMD, ¿qué fortalezas y debilidades idénticas en su funcionalidad relaciona con la detección de defectos de código?
 
 **Fortalezas:**
