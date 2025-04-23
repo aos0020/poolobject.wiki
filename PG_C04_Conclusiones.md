@@ -46,17 +46,16 @@ Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigu
 
 ## Conclusión
 
-## Conclusión
+Tras analizar el repositorio ByteLegend con las herramientas InCode y PMD, y aplicar métricas orientadas a objetos, se ha comprobado que la detección de defectos de diseño es un proceso semi-automático que requiere validación humana. Las herramientas son complementarias: PMD permite un análisis superficial rápido, mientras que InCode facilita la detección de defectos más profundos y estructurales.
 
-Tras analizar el repositorio ByteLegend con las herramientas InCode y PMD, y aplicar métricas orientadas a objetos, se ha comprobado que la detección de defectos de diseño es un proceso semi-automático que requiere validación humana. Las herramientas son complementarias: PMD permite un análisis superficial rápido, mientras que InCode facilita la detección de defectos más profundos y estructurales. 
-
-Sin embargo, la detección objetiva depende de la interpretación del desarrollador y del contexto de uso del proyecto. Las métricas han resultado útiles como punto de partida para localizar áreas problemáticas, pero no son suficientes por sí solas. 
+Sin embargo, la detección objetiva depende de la interpretación del desarrollador y del contexto de uso del proyecto. Las métricas han resultado útiles como punto de partida para localizar áreas problemáticas, pero no son suficientes por sí solas.
 
 La combinación de herramientas, métricas y análisis manual permite una evaluación más completa del atributo de facilidad de mantenimiento del software.
 
 InCode proporciona una interpretación global del sistema que refuerza estas observaciones. Detecta jerarquías de clases poco profundas, con predominio de clases independientes y relaciones de herencia escasas. Las clases suelen ser bastante grandes, organizadas en paquetes muy densos (muchas clases por paquete). Los métodos, aunque son relativamente cortos, contienen una lógica compleja con muchas ramificaciones condicionales. Además, muestran una alta intensidad de acoplamiento (muchas llamadas a métodos), aunque con baja dispersión (llamadas a pocos tipos de clases).
 
 A nivel cuantitativo, se ha obtenido:
+
 - **NOP (Número de paquetes)**: 9  
 - **NOC (Número de clases)**: 295  
 - **NOM (Número de métodos)**: 8543  
@@ -64,3 +63,9 @@ A nivel cuantitativo, se ha obtenido:
 - **NOM/NOC** = 28,95 (promedio de métodos por clase)  
 
 Estos valores refuerzan la idea de una organización densa y compleja que puede dificultar el mantenimiento si no se gestiona adecuadamente.
+
+Además, no se ha observado ninguna clase abstracta excepto en una de las clases (`GitHubEvent`) del fichero `GitHubEvent.java`, lo que tiene un impacto directo en la métrica de abstracción (**A = NAC(NOAC en InCode) / NTC**), cuyo valor resulta ser **0** al no existir clases abstractas significativas (**NAC = 0**). Esto refleja un **sistema con un nivel de abstracción mínimo y una estabilidad también mínima**, lo cual es preocupante en términos de extensibilidad y mantenibilidad a largo plazo.
+
+Esta falta de abstracción se ve reflejada en patrones de diseño poco aprovechados, y se manifiesta en la repetición de código en múltiples clases como `Repo`, `Repo2`, `Repository` y `Repository2`, que replican funcionalidad de forma innecesaria y generan un elevado número de líneas duplicadas. Este problema, ya identificado en los defectos de código detectados anteriormente, puede derivar en un mayor esfuerzo de mantenimiento, mayor probabilidad de errores y una evolución más costosa del sistema a futuro.
+
+Por tanto, aunque las herramientas automáticas aportan valor inicial, este análisis confirma que **la revisión humana y la aplicación de buenas prácticas de diseño siguen siendo imprescindibles** para asegurar un desarrollo sostenible y de calidad.
