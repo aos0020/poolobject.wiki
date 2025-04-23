@@ -36,6 +36,10 @@ Estas herramientas pueden ayudar a la legibilidad del código pero creo que sigu
 
 
 
-## Conclusión general
+## Conclusión
 
-Tras analizar el repositorio ByteLegend con las herramientas InCode y PMD, y aplicar métricas orientadas a objetos, se ha comprobado que la detección de defectos de diseño es un proceso semi-automático que requiere validación humana. Las herramientas son complementarias: PMD permite un análisis superficial rápido, mientras que InCode facilita la detección de defectos más profundos y estructurales. Sin embargo, la detección objetiva depende de la interpretación del desarrollador y del contexto de uso del proyecto. Las métricas han resultado útiles como punto de partida para localizar áreas problemáticas, pero no son suficientes por sí solas. La combinación de herramientas, métricas y análisis manual permite una evaluación más completa del atributo de facilidad de mantenimiento del software.
+Tras analizar el repositorio ByteLegend con las herramientas InCode y PMD, y aplicar métricas orientadas a objetos, se ha comprobado que la detección de defectos de diseño es un proceso semi-automático que requiere validación humana. Las herramientas son complementarias: PMD permite un análisis superficial rápido, mientras que InCode facilita la detección de defectos más profundos y estructurales. 
+
+Sin embargo, la detección objetiva depende de la interpretación del desarrollador y del contexto de uso del proyecto. Las métricas han resultado útiles como punto de partida para localizar áreas problemáticas, pero no son suficientes por sí solas. 
+
+La combinación de herramientas, métricas y análisis manual permite una evaluación más completa del atributo de facilidad de mantenimiento del software.
