@@ -151,9 +151,12 @@ NOM/NOC = 28,95
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+|CognitiveComplexity|Method|equals(Object)(CheckRunGitHubEvent.java)|[5891](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CheckRunGitHubEvent.java#L5891)|              |PDM|
+|CognitiveComplexity|Method|hashCode()(CommitStatusGitHubEvent.java)|[4031](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java#L4031)|           |PDM|
+|CognitiveComplexity|Method|equals(Object)(CommitStatusGitHubEvent.java)|[4111](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/CommitStatusGitHubEvent.java#L4111)|           |PDM|
+|CognitiveComplexity|Method|equals(Object)(PullRequestGitHubEvent.java) * |[4691](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L4691)|            |PDM|
+|CognitiveComplexity|Method|toString()(PullRequestGitHubEvent.java) * |[5968](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L5968)|            |PDM|
+|CognitiveComplexity|Method|hasCode()(PullRequestGitHubEvent.java) * |[6312](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L6312)|            |PDM|
+|NcssCount|Method|toString()(PullRequestGitHubEvent.java) * |[7678](https://github.com/ByteLegend/ByteLegend/blob/b1e831a83b4d3d43182014e2bf8064973d1ccf00/server-shared/json-model/src/main/java/com/bytelegend/app/jsonmodel/generated/event/PullRequestGitHubEvent.java#L7678)| NCSS       |PDM|
+
+* Por repetirse las clases con pequeñas variaciones  Repo, Repo2,  Repository y Repository2 los metodos equals, hashCode, toString tienen los mismos defectos solo se ponen algunos ejemplos. A = NAC/NTC=0 por ser NAC=0 en casi todas las clases, falta de clases Abstractas.
