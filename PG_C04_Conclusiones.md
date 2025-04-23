@@ -1,8 +1,5 @@
-## Conclusiones aplicaciones de identificación de defectos del grupo 1
+##  Preguntas de reflexión para las conclusiones 
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
-
-Preguntas:
 ¿Es objetiva la identificación de defectos mediante reglas de detección? Es decir ¿la regla de
 detección puede identificar falsos positivos en las entidades de código?
 
