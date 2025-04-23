@@ -7,6 +7,8 @@ La identificación de defectos mediante reglas de detección no es completamente
 
 ¿Ayudan las métricas a localizar defectos de código?
 
+Sí, las métricas son una herramienta muy útil para identificar posibles defectos, ya que permiten observar desviaciones en la complejidad, cohesión o acoplamiento de las entidades del código. Por ejemplo, un valor elevado de WMC (Weighted Methods per Class) puede indicar una clase con demasiada lógica, lo que sugiere un posible “Long Class” o “God Class”.
+
 ¿Todos los defectos de código pueden ser localizados con métricas de código? Indica algún ejemplo
 de los obtenidos después de realizar la práctica.
 
